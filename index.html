@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zynthian Sound Manager</title>
+    <link rel="stylesheet" href="static/css/style.css">
+    <link rel="icon" href="static/images/logo.svg" type="image/svg">
+</head>
+<body>
+    <div class="top-bar-container">
+        <nav>
+            <button id="menu-btn" title="Open the menu">☰</button>
+            <div class="menu" id="menu">
+                <a href="#" id="import-btn">Import and overwrite...</a>
+                <a href="#" id="import-append-btn">Import and update...</a>
+                <a href="#" id="export-btn">Export</a>
+                <hr>
+                <a href="#" id="clear-data-btn">Clear user data</a>
+                <input type="file" id="import-input" accept="application/json" style="display:none">
+            </div>
+        </nav>
+        <input type="text" id="search-input" placeholder="Start typing to search...">
+        <button id="search-clear" title="Clear search">❌</button>
+    </div>
+    <div class="container">
+        <div id="categories" class="column">
+            <h2>Categories <span id="category-count"></span></h2>
+            <ul id="category-list"></ul>
+        </div>
+        <div id="tags-container" class="column splitted">
+            <h2>Engines <span id="engine-count"></span></h2>
+            <div id="engines">
+                <ul id="engine-list"></ul>
+            </div><br>
+            <h2>Tags <span id="tag-count"></span></h2>
+            <div id="tags">
+                <ul id="tag-list"></ul>
+            </div>
+        </div>
+        <div id="clips" class="column">
+            <h2>Presets <span id="clip-count"></span></h2>
+            <ul id="clip-list"></ul>
+        </div>
+    </div>
+    <script src="static/js/wavesurfer.min.js"></script>
+    <script src="static/js/app.js"></script>
+    <div id="piano-keyboard">
+        <div id="selected-clip-display"></div>
+    </div>
+    <button id="toggle-piano">Hide</button>
+</body>
+</html>
