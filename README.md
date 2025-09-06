@@ -2,6 +2,25 @@
 
 Collection of the available sounds in Zynthian, given by its engines and presets.
 
+Online app: https://oscaracena.github.io/zynthian-soundlib
+
+
+## TODO ideas
+
+* Show møre information about an engine, like his rating, description, etc.
+
+* Support for removing system tags; if a user tag starts with -, then it is considered a negative tag, and if there are a system tag, it is removed. It could be added easily in edit clips. Problem: if a negative tag is not shown, nor used on searches, how can it be removed? Maybe edit mode show them, but how to reach a preset with a negative tag?
+
+* Add a category with user tags only, negative and positive. It only shows tags (nor engines), and all clips with that tag.
+
+* Review/fix aspect in mobile platforms.
+
+* Support for user collections, seen as categories.
+
+* Add support for MIDI player, to test the selected preset. It may be out of the initial scope of the application, as MIDI files could be very complex, and we can offer only a very basic sample playing. Investigate it further first.
+
+* TAGS: snare drum -> snare
+
 
 ## Engines status
 
@@ -9,7 +28,7 @@ Collection of the available sounds in Zynthian, given by its engines and presets
 * Aeolus - Pipe Organ Emulator
 * [DONE] AirFont320
 * [NOT-FINISHED] amsynth
-* Beep
+* [?] Beep
 * [DONE] Black Pearl 4A
 * [DONE] Black Pearl 4B
 * [DONE] Black Pearl 5
@@ -24,14 +43,14 @@ Collection of the available sounds in Zynthian, given by its engines and presets
 * [DONE] Calf Monosynth
 * [DONE] Calf Organ
 * [DONE] Calf Wavetable
-* Dexed
-* DrMr Sampler
-* DrumGizmo
-* Drumkits Percussion
-* drumkv1
-* DrumSynth
-* Example Metronome
-* Exampler
+* [DONE] Dexed
+* [?] DrMr Sampler
+* [?] DrumGizmo
+* [DONE] Drumkits Percussion
+* [?] drumkv1
+* [DONE] DrumSynth
+* [?] Example Metronome
+* [?] Exampler
 * Fabla
 * Fluid Bass
 * Fluid Brass

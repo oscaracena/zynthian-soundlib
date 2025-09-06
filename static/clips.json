@@ -13561,14 +13561,6 @@
             }
          },
          "DX7II_VRC-1003-B1_PERCUSSION_SE": {
-            "Bad trip": {
-               "A": "clips/93341b50-2b21-4d09-abe8-d9f56da0859f-A.ogg",
-               "B": "clips/93341b50-2b21-4d09-abe8-d9f56da0859f-B.ogg",
-               "C": "clips/93341b50-2b21-4d09-abe8-d9f56da0859f-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
             "Basement": {
                "A": "clips/9edac6cc-4f4c-4a02-8a32-18385b61a70b-A.ogg",
                "B": "clips/9edac6cc-4f4c-4a02-8a32-18385b61a70b-B.ogg",
@@ -13580,14 +13572,6 @@
                   "snare drum"
                ],
                "ai-tagged": true
-            },
-            "Catch it": {
-               "A": "clips/0ef9bb21-8bf0-473e-9d6a-9c41de2f8c3b-A.ogg",
-               "B": "clips/0ef9bb21-8bf0-473e-9d6a-9c41de2f8c3b-B.ogg",
-               "C": "clips/0ef9bb21-8bf0-473e-9d6a-9c41de2f8c3b-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
             },
             "Coil": {
                "A": "clips/5eca03ae-34ec-4d4e-bc6f-70968079d863-A.ogg",
@@ -14092,14 +14076,6 @@
                ],
                "ai-tagged": true
             },
-            "Passing": {
-               "A": "clips/c47b5b1c-1727-4892-a85b-a772f86ea388-A.ogg",
-               "B": "clips/c47b5b1c-1727-4892-a85b-a772f86ea388-B.ogg",
-               "C": "clips/c47b5b1c-1727-4892-a85b-a772f86ea388-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
             "Police car": {
                "A": "clips/a6c3b67b-3db3-493d-b6dd-b4f986bcae3b-A.ogg",
                "B": "clips/a6c3b67b-3db3-493d-b6dd-b4f986bcae3b-B.ogg",
@@ -14139,15 +14115,6 @@
                   "noise"
                ],
                "ai-tagged": true
-            },
-            "Sea Side": {
-               "A": "clips/03394f5c-c1cf-469a-a872-22f3f7daea1d-A.ogg",
-               "B": "clips/03394f5c-c1cf-469a-a872-22f3f7daea1d-B.ogg",
-               "C": "clips/03394f5c-c1cf-469a-a872-22f3f7daea1d-C.ogg",
-               "tags": [
-                  "chiptune",
-                  "engine:dexed"
-               ]
             },
             "Siren": {
                "A": "clips/8a4fe4d5-764a-4ef1-b041-007263202856-A.ogg",
@@ -17050,30 +17017,6 @@
                ],
                "ai-tagged": true
             },
-            "STORM 1": {
-               "A": "clips/7cf9597f-c95d-4e7c-98f8-fa429ccbfd22-A.ogg",
-               "B": "clips/7cf9597f-c95d-4e7c-98f8-fa429ccbfd22-B.ogg",
-               "C": "clips/7cf9597f-c95d-4e7c-98f8-fa429ccbfd22-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
-            "STORM 2": {
-               "A": "clips/54442961-109e-4cd9-b130-6b14048296b1-A.ogg",
-               "B": "clips/54442961-109e-4cd9-b130-6b14048296b1-B.ogg",
-               "C": "clips/54442961-109e-4cd9-b130-6b14048296b1-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
-            "TEL CALL 1": {
-               "A": "clips/f9a7ff34-e7f3-40df-9833-17fb0e7a0092-A.ogg",
-               "B": "clips/f9a7ff34-e7f3-40df-9833-17fb0e7a0092-B.ogg",
-               "C": "clips/f9a7ff34-e7f3-40df-9833-17fb0e7a0092-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
             "TEL CALL 2": {
                "A": "clips/3f69be69-a2c3-4024-89df-8419e12b8115-A.ogg",
                "B": "clips/3f69be69-a2c3-4024-89df-8419e12b8115-B.ogg",
@@ -17148,14 +17091,6 @@
                   "water"
                ],
                "ai-tagged": true
-            },
-            "WAVE 4": {
-               "A": "clips/650ccedc-c5bb-4f8e-a20e-9d2d00c10ef4-A.ogg",
-               "B": "clips/650ccedc-c5bb-4f8e-a20e-9d2d00c10ef4-B.ogg",
-               "C": "clips/650ccedc-c5bb-4f8e-a20e-9d2d00c10ef4-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
             }
          },
          "DX7_VRC-105-B_SOUND_EFFECT": {
@@ -19297,14 +19232,6 @@
                "A": "clips/b8b9f685-2b5c-40f0-804a-504c21d9d044-A.ogg",
                "B": "clips/b8b9f685-2b5c-40f0-804a-504c21d9d044-B.ogg",
                "C": "clips/b8b9f685-2b5c-40f0-804a-504c21d9d044-C.ogg",
-               "tags": [
-                  "engine:dexed"
-               ]
-            },
-            "FM Teapot": {
-               "A": "clips/e817a41f-956a-4c1b-bb66-4b150ce4b119-A.ogg",
-               "B": "clips/e817a41f-956a-4c1b-bb66-4b150ce4b119-B.ogg",
-               "C": "clips/e817a41f-956a-4c1b-bb66-4b150ce4b119-C.ogg",
                "tags": [
                   "engine:dexed"
                ]
@@ -23734,17 +23661,6 @@
                   "noise"
                ],
                "ai-tagged": true
-            },
-            "32  TAKE OFF": {
-               "A": "clips/9b683d02-01f7-4b35-b3c5-844679287901-A.ogg",
-               "B": "clips/9b683d02-01f7-4b35-b3c5-844679287901-B.ogg",
-               "C": "clips/9b683d02-01f7-4b35-b3c5-844679287901-C.ogg",
-               "tags": [
-                  "beep, bleep",
-                  "engine:dexed",
-                  "telephone"
-               ],
-               "ai-tagged": true
             }
          },
          "ROM1B": {
@@ -23753,47 +23669,2723 @@
                "B": "clips/f3a01fc1-73fb-4461-85f4-c64203249fff-B.ogg",
                "C": "clips/f3a01fc1-73fb-4461-85f4-c64203249fff-C.ogg",
                "tags": [
-                  "engine:dexed"
-               ]
+                  "electric piano",
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
             },
             "02  PIANO   5": {
                "A": "clips/f1e0a716-0506-40d9-85da-f7385ee8ffc4-A.ogg",
                "B": "clips/f1e0a716-0506-40d9-85da-f7385ee8ffc4-B.ogg",
                "C": "clips/f1e0a716-0506-40d9-85da-f7385ee8ffc4-C.ogg",
                "tags": [
-                  "engine:dexed"
-               ]
+                  "electric piano",
+                  "engine:dexed",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
             },
             "03  E.PIANO 2": {
                "A": "clips/1f9f8168-f549-4f03-8dfe-5d2858a21055-A.ogg",
                "B": "clips/1f9f8168-f549-4f03-8dfe-5d2858a21055-B.ogg",
                "C": "clips/1f9f8168-f549-4f03-8dfe-5d2858a21055-C.ogg",
                "tags": [
-                  "engine:dexed"
-               ]
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
             },
             "04  E.PIANO 3": {
                "A": "clips/1c6e31e1-9f02-4e92-94f3-87ed76215158-A.ogg",
                "B": "clips/1c6e31e1-9f02-4e92-94f3-87ed76215158-B.ogg",
                "C": "clips/1c6e31e1-9f02-4e92-94f3-87ed76215158-C.ogg",
                "tags": [
-                  "engine:dexed"
-               ]
+                  "electric piano",
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
             },
             "05  E.PIANO 4": {
                "A": "clips/408e80e3-912a-4aea-9b00-37e25b905b3d-A.ogg",
                "B": "clips/408e80e3-912a-4aea-9b00-37e25b905b3d-B.ogg",
                "C": "clips/408e80e3-912a-4aea-9b00-37e25b905b3d-C.ogg",
                "tags": [
-                  "engine:dexed"
-               ]
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
             },
             "06  PIANO 5THS": {
                "A": "clips/1a1fc509-e806-4949-ad52-2d4c9a8e4eb9-A.ogg",
                "B": "clips/1a1fc509-e806-4949-ad52-2d4c9a8e4eb9-B.ogg",
                "C": "clips/1a1fc509-e806-4949-ad52-2d4c9a8e4eb9-C.ogg",
                "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "mallet",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "07  CELESTE": {
+               "A": "clips/3ba822fb-8132-46b6-8746-81ae66d4f520-A.ogg",
+               "B": "clips/3ba822fb-8132-46b6-8746-81ae66d4f520-B.ogg",
+               "C": "clips/3ba822fb-8132-46b6-8746-81ae66d4f520-C.ogg",
+               "tags": [
+                  "alarm",
+                  "busy signal",
+                  "dial tone",
+                  "engine:dexed",
+                  "sine wave",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "08  TOY PIANO": {
+               "A": "clips/d6e6a5b8-908e-4670-a786-e2058f4ef399-A.ogg",
+               "B": "clips/d6e6a5b8-908e-4670-a786-e2058f4ef399-B.ogg",
+               "C": "clips/d6e6a5b8-908e-4670-a786-e2058f4ef399-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "glockenspiel",
+                  "sine wave",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "10  HARPSICH 3": {
+               "A": "clips/38872ae5-6c0f-4bd2-b270-68c30eba2d27-A.ogg",
+               "B": "clips/38872ae5-6c0f-4bd2-b270-68c30eba2d27-B.ogg",
+               "C": "clips/38872ae5-6c0f-4bd2-b270-68c30eba2d27-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "harpsichord"
+               ],
+               "ai-tagged": true
+            },
+            "11  CLAV    2": {
+               "A": "clips/c51eb965-b7cc-462e-8cbe-8dcf32f9acf4-A.ogg",
+               "B": "clips/c51eb965-b7cc-462e-8cbe-8dcf32f9acf4-B.ogg",
+               "C": "clips/c51eb965-b7cc-462e-8cbe-8dcf32f9acf4-C.ogg",
+               "tags": [
+                  "effects unit",
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "12  CLAV    3": {
+               "A": "clips/824382b9-2bf0-4761-a930-e25481b37107-A.ogg",
+               "B": "clips/824382b9-2bf0-4761-a930-e25481b37107-B.ogg",
+               "C": "clips/824382b9-2bf0-4761-a930-e25481b37107-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "13  E.ORGAN 2": {
+               "A": "clips/a2b896b2-b54a-49fc-be4b-5a28970ead11-A.ogg",
+               "B": "clips/a2b896b2-b54a-49fc-be4b-5a28970ead11-B.ogg",
+               "C": "clips/a2b896b2-b54a-49fc-be4b-5a28970ead11-C.ogg",
+               "tags": [
                   "engine:dexed"
+               ]
+            },
+            "14  E.ORGAN 3": {
+               "A": "clips/5f98425e-38f1-45f0-8231-5ddd722d1594-A.ogg",
+               "B": "clips/5f98425e-38f1-45f0-8231-5ddd722d1594-B.ogg",
+               "C": "clips/5f98425e-38f1-45f0-8231-5ddd722d1594-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "15  E.ORGAN 4": {
+               "A": "clips/83451cbe-be89-46a9-a7c7-914d72e8e9e9-A.ogg",
+               "B": "clips/83451cbe-be89-46a9-a7c7-914d72e8e9e9-B.ogg",
+               "C": "clips/83451cbe-be89-46a9-a7c7-914d72e8e9e9-C.ogg",
+               "tags": [
+                  "busy signal",
+                  "engine:dexed",
+                  "sine wave",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "16  E.ORGAN 5": {
+               "A": "clips/b050260d-0c91-41ad-9b49-a2816f32f41d-A.ogg",
+               "B": "clips/b050260d-0c91-41ad-9b49-a2816f32f41d-B.ogg",
+               "C": "clips/b050260d-0c91-41ad-9b49-a2816f32f41d-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "17  PIPES   2": {
+               "A": "clips/507c7042-f3a5-4d1a-944d-8d462896b5ec-A.ogg",
+               "B": "clips/507c7042-f3a5-4d1a-944d-8d462896b5ec-B.ogg",
+               "C": "clips/507c7042-f3a5-4d1a-944d-8d462896b5ec-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "18  PIPES   3": {
+               "A": "clips/754b71b6-5d34-4123-a112-5ef9e98bb36c-A.ogg",
+               "B": "clips/754b71b6-5d34-4123-a112-5ef9e98bb36c-B.ogg",
+               "C": "clips/754b71b6-5d34-4123-a112-5ef9e98bb36c-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "19  PIPES   4": {
+               "A": "clips/6f292ebc-066d-4e19-a385-18022a778186-A.ogg",
+               "B": "clips/6f292ebc-066d-4e19-a385-18022a778186-B.ogg",
+               "C": "clips/6f292ebc-066d-4e19-a385-18022a778186-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "20  CALIOPE": {
+               "A": "clips/383ce8cd-62f9-48e6-a1f5-24bc652fcef5-A.ogg",
+               "B": "clips/383ce8cd-62f9-48e6-a1f5-24bc652fcef5-B.ogg",
+               "C": "clips/383ce8cd-62f9-48e6-a1f5-24bc652fcef5-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "singing bowl",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "21  ACCORDION": {
+               "A": "clips/f2a1aead-4010-4e0a-8319-0bfa57bbbb2d-A.ogg",
+               "B": "clips/f2a1aead-4010-4e0a-8319-0bfa57bbbb2d-B.ogg",
+               "C": "clips/f2a1aead-4010-4e0a-8319-0bfa57bbbb2d-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "22  SITAR": {
+               "A": "clips/c78a1de8-4ffe-47a4-97d3-33d704b01922-A.ogg",
+               "B": "clips/c78a1de8-4ffe-47a4-97d3-33d704b01922-B.ogg",
+               "C": "clips/c78a1de8-4ffe-47a4-97d3-33d704b01922-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "inside, small room",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "23  GUITAR  3": {
+               "A": "clips/c62229fa-699c-4e2c-b0d8-a3654c1cd9f8-A.ogg",
+               "B": "clips/c62229fa-699c-4e2c-b0d8-a3654c1cd9f8-B.ogg",
+               "C": "clips/c62229fa-699c-4e2c-b0d8-a3654c1cd9f8-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "24  GUITAR  4": {
+               "A": "clips/d44f0b8f-9c3e-45fe-9181-3eb09a7de8e2-A.ogg",
+               "B": "clips/d44f0b8f-9c3e-45fe-9181-3eb09a7de8e2-B.ogg",
+               "C": "clips/d44f0b8f-9c3e-45fe-9181-3eb09a7de8e2-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "25  GUITAR  5": {
+               "A": "clips/1a71f221-b978-4081-826a-74d2bf77d553-A.ogg",
+               "B": "clips/1a71f221-b978-4081-826a-74d2bf77d553-B.ogg",
+               "C": "clips/1a71f221-b978-4081-826a-74d2bf77d553-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "26  GUITAR  6": {
+               "A": "clips/2eec1f10-f5e3-45fe-9e06-1c31dc397b73-A.ogg",
+               "B": "clips/2eec1f10-f5e3-45fe-9e06-1c31dc397b73-B.ogg",
+               "C": "clips/2eec1f10-f5e3-45fe-9e06-1c31dc397b73-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "pizzicato",
+                  "ringtone"
+               ],
+               "ai-tagged": true
+            },
+            "27  LUTE": {
+               "A": "clips/8ebc84e5-8b9c-42f4-ad3a-c59202bb5d9f-A.ogg",
+               "B": "clips/8ebc84e5-8b9c-42f4-ad3a-c59202bb5d9f-B.ogg",
+               "C": "clips/8ebc84e5-8b9c-42f4-ad3a-c59202bb5d9f-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "mallet",
+                  "vibraphone"
+               ],
+               "ai-tagged": true
+            },
+            "28  BANJO": {
+               "A": "clips/e30594ce-81df-41c1-9e1a-6a1c69fd9ac8-A.ogg",
+               "B": "clips/e30594ce-81df-41c1-9e1a-6a1c69fd9ac8-B.ogg",
+               "C": "clips/e30594ce-81df-41c1-9e1a-6a1c69fd9ac8-C.ogg",
+               "tags": [
+                  "alarm",
+                  "clang",
+                  "ding",
+                  "engine:dexed",
+                  "honk"
+               ],
+               "ai-tagged": true
+            },
+            "29  HARP    1": {
+               "A": "clips/b03889af-65aa-4128-aa60-58410751c1d2-A.ogg",
+               "B": "clips/b03889af-65aa-4128-aa60-58410751c1d2-B.ogg",
+               "C": "clips/b03889af-65aa-4128-aa60-58410751c1d2-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "harmonic",
+                  "sine wave",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "31  BASS    3": {
+               "A": "clips/0913614b-a26b-4923-9bf5-1c7183577517-A.ogg",
+               "B": "clips/0913614b-a26b-4923-9bf5-1c7183577517-B.ogg",
+               "C": "clips/0913614b-a26b-4923-9bf5-1c7183577517-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "32  BASS    4": {
+               "A": "clips/ccbc7b3e-57ec-4700-85be-fe4b9b09e821-A.ogg",
+               "B": "clips/ccbc7b3e-57ec-4700-85be-fe4b9b09e821-B.ogg",
+               "C": "clips/ccbc7b3e-57ec-4700-85be-fe4b9b09e821-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            }
+         },
+         "ROM2A": {
+            "01  PICCOLO": {
+               "A": "clips/1e5055a3-e175-4979-8d9f-93b419f41b17-A.ogg",
+               "B": "clips/1e5055a3-e175-4979-8d9f-93b419f41b17-B.ogg",
+               "C": "clips/1e5055a3-e175-4979-8d9f-93b419f41b17-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "busy signal",
+                  "engine:dexed",
+                  "sine wave",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "02  FLUTE   2": {
+               "A": "clips/f0c9fb36-6713-4f1d-a6ce-6d5af350e7c2-A.ogg",
+               "B": "clips/f0c9fb36-6713-4f1d-a6ce-6d5af350e7c2-B.ogg",
+               "C": "clips/f0c9fb36-6713-4f1d-a6ce-6d5af350e7c2-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "03  OBOE": {
+               "A": "clips/f9aa4d4c-1025-4b57-a5c7-1e67a5ae493d-A.ogg",
+               "B": "clips/f9aa4d4c-1025-4b57-a5c7-1e67a5ae493d-B.ogg",
+               "C": "clips/f9aa4d4c-1025-4b57-a5c7-1e67a5ae493d-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed",
+                  "honk",
+                  "horn",
+                  "siren"
+               ],
+               "ai-tagged": true
+            },
+            "04  CLARINET": {
+               "A": "clips/87d6f419-fe51-49fb-bb9c-9d71bfb81166-A.ogg",
+               "B": "clips/87d6f419-fe51-49fb-bb9c-9d71bfb81166-B.ogg",
+               "C": "clips/87d6f419-fe51-49fb-bb9c-9d71bfb81166-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "05  SAX BC": {
+               "A": "clips/8e2d00a7-b569-4501-ae3b-2276f57ca87b-A.ogg",
+               "B": "clips/8e2d00a7-b569-4501-ae3b-2276f57ca87b-B.ogg",
+               "C": "clips/8e2d00a7-b569-4501-ae3b-2276f57ca87b-C.ogg",
+               "tags": [
+                  "busy signal",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "06  BASSOON": {
+               "A": "clips/1db25646-1015-4d04-8eb3-e1cd9b345104-A.ogg",
+               "B": "clips/1db25646-1015-4d04-8eb3-e1cd9b345104-B.ogg",
+               "C": "clips/1db25646-1015-4d04-8eb3-e1cd9b345104-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "07  STRINGS 4": {
+               "A": "clips/fb1bff77-6146-4576-87d6-087f39f39d60-A.ogg",
+               "B": "clips/fb1bff77-6146-4576-87d6-087f39f39d60-B.ogg",
+               "C": "clips/fb1bff77-6146-4576-87d6-087f39f39d60-C.ogg",
+               "tags": [
+                  "distortion",
+                  "effects unit",
+                  "engine:dexed",
+                  "noise"
+               ],
+               "ai-tagged": true
+            },
+            "08  STRINGS 5": {
+               "A": "clips/8291be0e-2787-46de-bd88-714867c60ff9-A.ogg",
+               "B": "clips/8291be0e-2787-46de-bd88-714867c60ff9-B.ogg",
+               "C": "clips/8291be0e-2787-46de-bd88-714867c60ff9-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "09  STRINGS 6": {
+               "A": "clips/c9f338b3-79cf-47b9-9582-44c183332465-A.ogg",
+               "B": "clips/c9f338b3-79cf-47b9-9582-44c183332465-B.ogg",
+               "C": "clips/c9f338b3-79cf-47b9-9582-44c183332465-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "10  STRINGS 7": {
+               "A": "clips/afd3a252-9b77-4456-b761-666e9ae61e55-A.ogg",
+               "B": "clips/afd3a252-9b77-4456-b761-666e9ae61e55-B.ogg",
+               "C": "clips/afd3a252-9b77-4456-b761-666e9ae61e55-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed",
+                  "trombone"
+               ],
+               "ai-tagged": true
+            },
+            "11  STRINGS 8": {
+               "A": "clips/cc1aac68-f21f-4f05-9def-3642ac5a3bb4-A.ogg",
+               "B": "clips/cc1aac68-f21f-4f05-9def-3642ac5a3bb4-B.ogg",
+               "C": "clips/cc1aac68-f21f-4f05-9def-3642ac5a3bb4-C.ogg",
+               "tags": [
+                  "ding",
+                  "engine:dexed",
+                  "ping"
+               ],
+               "ai-tagged": true
+            },
+            "12  BRASS   4": {
+               "A": "clips/2cc57325-083c-43fd-8c7c-83bd25f86479-A.ogg",
+               "B": "clips/2cc57325-083c-43fd-8c7c-83bd25f86479-B.ogg",
+               "C": "clips/2cc57325-083c-43fd-8c7c-83bd25f86479-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "13  BRASS   5": {
+               "A": "clips/152c0c53-58f6-4599-81a3-9d2ce90824bf-A.ogg",
+               "B": "clips/152c0c53-58f6-4599-81a3-9d2ce90824bf-B.ogg",
+               "C": "clips/152c0c53-58f6-4599-81a3-9d2ce90824bf-C.ogg",
+               "tags": [
+                  "distortion",
+                  "effects unit",
+                  "engine:dexed",
+                  "guitar"
+               ],
+               "ai-tagged": true
+            },
+            "14  BRASS 6 BC": {
+               "A": "clips/1f0b6a32-1612-4afe-bcc8-fe0d16a1e51a-A.ogg",
+               "B": "clips/1f0b6a32-1612-4afe-bcc8-fe0d16a1e51a-B.ogg",
+               "C": "clips/1f0b6a32-1612-4afe-bcc8-fe0d16a1e51a-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed",
+                  "honk",
+                  "trumpet"
+               ],
+               "ai-tagged": true
+            },
+            "15  BRASS   7": {
+               "A": "clips/ea93d46f-71c2-44e8-9b7f-b807d2b72255-A.ogg",
+               "B": "clips/ea93d46f-71c2-44e8-9b7f-b807d2b72255-B.ogg",
+               "C": "clips/ea93d46f-71c2-44e8-9b7f-b807d2b72255-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "16  BRASS   8": {
+               "A": "clips/b0370963-74af-4900-827b-024c30f7f256-A.ogg",
+               "B": "clips/b0370963-74af-4900-827b-024c30f7f256-B.ogg",
+               "C": "clips/b0370963-74af-4900-827b-024c30f7f256-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar"
+               ],
+               "ai-tagged": true
+            },
+            "17  RECORDER": {
+               "A": "clips/e8175391-36b1-4276-b815-eafdfb5e9c15-A.ogg",
+               "B": "clips/e8175391-36b1-4276-b815-eafdfb5e9c15-B.ogg",
+               "C": "clips/e8175391-36b1-4276-b815-eafdfb5e9c15-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sine wave"
+               ],
+               "ai-tagged": true
+            },
+            "18  HARMONICA1": {
+               "A": "clips/6efb0dae-a79e-4b09-a86e-83b0fc14c345-A.ogg",
+               "B": "clips/6efb0dae-a79e-4b09-a86e-83b0fc14c345-B.ogg",
+               "C": "clips/6efb0dae-a79e-4b09-a86e-83b0fc14c345-C.ogg",
+               "tags": [
+                  "accordion",
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "19  HRMNCA2 BC": {
+               "A": "clips/8da6d2a7-112d-4fbe-b4d3-2d4dec98fd62-A.ogg",
+               "B": "clips/8da6d2a7-112d-4fbe-b4d3-2d4dec98fd62-B.ogg",
+               "C": "clips/8da6d2a7-112d-4fbe-b4d3-2d4dec98fd62-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "20  VOICE   2": {
+               "A": "clips/d25ffc5f-abad-4597-a715-10a4c15cabde-A.ogg",
+               "B": "clips/d25ffc5f-abad-4597-a715-10a4c15cabde-B.ogg",
+               "C": "clips/d25ffc5f-abad-4597-a715-10a4c15cabde-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "21  VOICE   3": {
+               "A": "clips/01ee9919-6a24-4b32-897a-4a6144269d75-A.ogg",
+               "B": "clips/01ee9919-6a24-4b32-897a-4a6144269d75-B.ogg",
+               "C": "clips/01ee9919-6a24-4b32-897a-4a6144269d75-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sine wave",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "22  GLOKENSPL": {
+               "A": "clips/4ade2414-5c10-418f-bc7f-0e3569b7eed0-A.ogg",
+               "B": "clips/4ade2414-5c10-418f-bc7f-0e3569b7eed0-B.ogg",
+               "C": "clips/4ade2414-5c10-418f-bc7f-0e3569b7eed0-C.ogg",
+               "tags": [
+                  "ding",
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed",
+                  "sine wave"
+               ],
+               "ai-tagged": true
+            },
+            "23  VIBE    2": {
+               "A": "clips/5b1f6b04-1677-4dd7-8b59-6b73cca1ad27-A.ogg",
+               "B": "clips/5b1f6b04-1677-4dd7-8b59-6b73cca1ad27-B.ogg",
+               "C": "clips/5b1f6b04-1677-4dd7-8b59-6b73cca1ad27-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "glockenspiel",
+                  "mallet"
+               ],
+               "ai-tagged": true
+            },
+            "24  XYLOPHONE": {
+               "A": "clips/958770b4-4a05-448b-b732-13f8cab9edee-A.ogg",
+               "B": "clips/958770b4-4a05-448b-b732-13f8cab9edee-B.ogg",
+               "C": "clips/958770b4-4a05-448b-b732-13f8cab9edee-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "ding",
+                  "engine:dexed",
+                  "glass",
+                  "plop"
+               ],
+               "ai-tagged": true
+            },
+            "25  CHIMES": {
+               "A": "clips/ac4ff142-3273-4e0d-bcff-4200eb2729f8-A.ogg",
+               "B": "clips/ac4ff142-3273-4e0d-bcff-4200eb2729f8-B.ogg",
+               "C": "clips/ac4ff142-3273-4e0d-bcff-4200eb2729f8-C.ogg",
+               "tags": [
+                  "ding",
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "26  GONG    1": {
+               "A": "clips/6419adf3-f498-45dc-9c9d-3c2fa5547a12-A.ogg",
+               "B": "clips/6419adf3-f498-45dc-9c9d-3c2fa5547a12-B.ogg",
+               "C": "clips/6419adf3-f498-45dc-9c9d-3c2fa5547a12-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "27  GONG    2": {
+               "A": "clips/dd377e69-ed08-4fcf-aaa3-9ff66af02754-A.ogg",
+               "B": "clips/dd377e69-ed08-4fcf-aaa3-9ff66af02754-B.ogg",
+               "C": "clips/dd377e69-ed08-4fcf-aaa3-9ff66af02754-C.ogg",
+               "tags": [
+                  "effects unit",
+                  "engine:dexed",
+                  "mallet",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "28  BELLS": {
+               "A": "clips/b0cb6d82-8de0-47db-abd3-520b75165cc6-A.ogg",
+               "B": "clips/b0cb6d82-8de0-47db-abd3-520b75165cc6-B.ogg",
+               "C": "clips/b0cb6d82-8de0-47db-abd3-520b75165cc6-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "singing bowl",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "29  COW BELL": {
+               "A": "clips/efd4c380-9c01-4f01-a345-affa29d7e86c-A.ogg",
+               "B": "clips/efd4c380-9c01-4f01-a345-affa29d7e86c-B.ogg",
+               "C": "clips/efd4c380-9c01-4f01-a345-affa29d7e86c-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "clang",
+                  "ding",
+                  "engine:dexed",
+                  "glass"
+               ],
+               "ai-tagged": true
+            },
+            "30  BLOCK": {
+               "A": "clips/1a581a0a-d758-4ec2-b32d-969f68a4f1b0-A.ogg",
+               "B": "clips/1a581a0a-d758-4ec2-b32d-969f68a4f1b0-B.ogg",
+               "C": "clips/1a581a0a-d758-4ec2-b32d-969f68a4f1b0-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "ding",
+                  "engine:dexed",
+                  "glass",
+                  "plop"
+               ],
+               "ai-tagged": true
+            },
+            "31  FLEXATONE": {
+               "A": "clips/76a0e945-19c8-496a-862c-91b36b01161a-A.ogg",
+               "B": "clips/76a0e945-19c8-496a-862c-91b36b01161a-B.ogg",
+               "C": "clips/76a0e945-19c8-496a-862c-91b36b01161a-C.ogg",
+               "tags": [
+                  "boing",
+                  "engine:dexed",
+                  "plop"
+               ],
+               "ai-tagged": true
+            },
+            "32  LOG DRUM": {
+               "A": "clips/d9ce51e0-be97-46ec-b813-53189b920390-A.ogg",
+               "B": "clips/d9ce51e0-be97-46ec-b813-53189b920390-B.ogg",
+               "C": "clips/d9ce51e0-be97-46ec-b813-53189b920390-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            }
+         },
+         "ROM2B": {
+            "01  SYN-LEAD 2": {
+               "A": "clips/73d2abcd-0ffc-49bc-912b-011e76ed686d-A.ogg",
+               "B": "clips/73d2abcd-0ffc-49bc-912b-011e76ed686d-B.ogg",
+               "C": "clips/73d2abcd-0ffc-49bc-912b-011e76ed686d-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "02  SYN-LEAD 3": {
+               "A": "clips/27e3982a-8aa7-49b8-9bf6-926c48004001-A.ogg",
+               "B": "clips/27e3982a-8aa7-49b8-9bf6-926c48004001-B.ogg",
+               "C": "clips/27e3982a-8aa7-49b8-9bf6-926c48004001-C.ogg",
+               "tags": [
+                  "bell",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "03  SYN-LEAD 4": {
+               "A": "clips/2622a00a-24d5-430a-8e4b-9c5a09c51bf3-A.ogg",
+               "B": "clips/2622a00a-24d5-430a-8e4b-9c5a09c51bf3-B.ogg",
+               "C": "clips/2622a00a-24d5-430a-8e4b-9c5a09c51bf3-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sine wave",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "04  SYN-LEAD 5": {
+               "A": "clips/3e642a04-7c11-4de6-92a6-a9b65705c52b-A.ogg",
+               "B": "clips/3e642a04-7c11-4de6-92a6-a9b65705c52b-B.ogg",
+               "C": "clips/3e642a04-7c11-4de6-92a6-a9b65705c52b-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "engine:dexed",
+                  "speech"
+               ],
+               "ai-tagged": true
+            },
+            "05  SYN-CLAV 1": {
+               "A": "clips/25a2ba03-b75b-4516-b8fd-01cae778c1d3-A.ogg",
+               "B": "clips/25a2ba03-b75b-4516-b8fd-01cae778c1d3-B.ogg",
+               "C": "clips/25a2ba03-b75b-4516-b8fd-01cae778c1d3-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "06  SYN-CLAV 2": {
+               "A": "clips/109f7eb3-c943-45e6-a3d5-842b17475d3e-A.ogg",
+               "B": "clips/109f7eb3-c943-45e6-a3d5-842b17475d3e-B.ogg",
+               "C": "clips/109f7eb3-c943-45e6-a3d5-842b17475d3e-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "07  SYN-CLAV 3": {
+               "A": "clips/8b05631f-57e8-4c59-b550-8221bae865de-A.ogg",
+               "B": "clips/8b05631f-57e8-4c59-b550-8221bae865de-B.ogg",
+               "C": "clips/8b05631f-57e8-4c59-b550-8221bae865de-C.ogg",
+               "tags": [
+                  "distortion",
+                  "effects unit",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "08  SYN-PIANO": {
+               "A": "clips/17cd7db6-98e5-474d-9e2e-4fcce5708bd3-A.ogg",
+               "B": "clips/17cd7db6-98e5-474d-9e2e-4fcce5708bd3-B.ogg",
+               "C": "clips/17cd7db6-98e5-474d-9e2e-4fcce5708bd3-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "09  SYNBRASS 1": {
+               "A": "clips/9684cf14-0b2b-47e2-b743-1f793a79a9c3-A.ogg",
+               "B": "clips/9684cf14-0b2b-47e2-b743-1f793a79a9c3-B.ogg",
+               "C": "clips/9684cf14-0b2b-47e2-b743-1f793a79a9c3-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "10  SYNBRASS 2": {
+               "A": "clips/4795d8fd-d3a5-4535-86c3-6676b3410e2d-A.ogg",
+               "B": "clips/4795d8fd-d3a5-4535-86c3-6676b3410e2d-B.ogg",
+               "C": "clips/4795d8fd-d3a5-4535-86c3-6676b3410e2d-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "11  SYNORGAN 1": {
+               "A": "clips/324c51ba-9491-4394-abb9-92fd44d614ee-A.ogg",
+               "B": "clips/324c51ba-9491-4394-abb9-92fd44d614ee-B.ogg",
+               "C": "clips/324c51ba-9491-4394-abb9-92fd44d614ee-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "12  SYNORGAN 2": {
+               "A": "clips/9fa7f0de-4978-42c7-8b4a-ff819eb75b23-A.ogg",
+               "B": "clips/9fa7f0de-4978-42c7-8b4a-ff819eb75b23-B.ogg",
+               "C": "clips/9fa7f0de-4978-42c7-8b4a-ff819eb75b23-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "inside, small room",
+                  "speech"
+               ],
+               "ai-tagged": true
+            },
+            "13  SYN-VOX": {
+               "A": "clips/f86b1027-2461-4b09-a886-4dea327b5c73-A.ogg",
+               "B": "clips/f86b1027-2461-4b09-a886-4dea327b5c73-B.ogg",
+               "C": "clips/f86b1027-2461-4b09-a886-4dea327b5c73-C.ogg",
+               "tags": [
+                  "busy signal",
+                  "engine:dexed",
+                  "sine wave"
+               ],
+               "ai-tagged": true
+            },
+            "14  SYN-ORCH": {
+               "A": "clips/ef59697a-a777-4149-8257-cbe8b46b4112-A.ogg",
+               "B": "clips/ef59697a-a777-4149-8257-cbe8b46b4112-B.ogg",
+               "C": "clips/ef59697a-a777-4149-8257-cbe8b46b4112-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "15  SYN-BASS 1": {
+               "A": "clips/9db187ec-0f96-4270-96e7-de9392668156-A.ogg",
+               "B": "clips/9db187ec-0f96-4270-96e7-de9392668156-B.ogg",
+               "C": "clips/9db187ec-0f96-4270-96e7-de9392668156-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "16  SYN-BASS 2": {
+               "A": "clips/8e0f1cb1-384a-480b-a3ad-8a7f5ae37658-A.ogg",
+               "B": "clips/8e0f1cb1-384a-480b-a3ad-8a7f5ae37658-B.ogg",
+               "C": "clips/8e0f1cb1-384a-480b-a3ad-8a7f5ae37658-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "17  HARP-FLUTE": {
+               "A": "clips/d7dcf49b-612f-481b-bbe0-46f3631b7c22-A.ogg",
+               "B": "clips/d7dcf49b-612f-481b-bbe0-46f3631b7c22-B.ogg",
+               "C": "clips/d7dcf49b-612f-481b-bbe0-46f3631b7c22-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed",
+                  "foghorn",
+                  "french horn"
+               ],
+               "ai-tagged": true
+            },
+            "18  BELL-FLUTE": {
+               "A": "clips/f8ebb609-28cc-4a2c-bb74-647de708b5f4-A.ogg",
+               "B": "clips/f8ebb609-28cc-4a2c-bb74-647de708b5f4-B.ogg",
+               "C": "clips/f8ebb609-28cc-4a2c-bb74-647de708b5f4-C.ogg",
+               "tags": [
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "19  E.P-BRS BC": {
+               "A": "clips/acc75d70-8d62-434e-a2ce-3e1c8a0bbe1f-A.ogg",
+               "B": "clips/acc75d70-8d62-434e-a2ce-3e1c8a0bbe1f-B.ogg",
+               "C": "clips/acc75d70-8d62-434e-a2ce-3e1c8a0bbe1f-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "honk"
+               ],
+               "ai-tagged": true
+            },
+            "20  T.BL-EXPA": {
+               "A": "clips/544899a5-0ff4-4f84-9ec8-c468e216e7ed-A.ogg",
+               "B": "clips/544899a5-0ff4-4f84-9ec8-c468e216e7ed-B.ogg",
+               "C": "clips/544899a5-0ff4-4f84-9ec8-c468e216e7ed-C.ogg",
+               "tags": [
+                  "bell",
+                  "church bell",
+                  "electric piano",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "21  CHIME-STRG": {
+               "A": "clips/728152af-bd6a-40b5-a4a6-b7af64efb3bb-A.ogg",
+               "B": "clips/728152af-bd6a-40b5-a4a6-b7af64efb3bb-B.ogg",
+               "C": "clips/728152af-bd6a-40b5-a4a6-b7af64efb3bb-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "22  B.DRM-SNAR": {
+               "A": "clips/c44d7b97-ef7e-4304-a67b-1b178ebf9476-A.ogg",
+               "B": "clips/c44d7b97-ef7e-4304-a67b-1b178ebf9476-B.ogg",
+               "C": "clips/c44d7b97-ef7e-4304-a67b-1b178ebf9476-C.ogg",
+               "tags": [
+                  "drum",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "23  SHIMMER": {
+               "A": "clips/6d9ffb76-fc22-475a-b5e5-803bdb2be5d7-A.ogg",
+               "B": "clips/6d9ffb76-fc22-475a-b5e5-803bdb2be5d7-B.ogg",
+               "C": "clips/6d9ffb76-fc22-475a-b5e5-803bdb2be5d7-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "engine:dexed",
+                  "speech"
+               ],
+               "ai-tagged": true
+            },
+            "24  EVOLUTION": {
+               "A": "clips/cfc223f7-4f5e-4e75-b0c1-5ca9e54236e7-A.ogg",
+               "B": "clips/cfc223f7-4f5e-4e75-b0c1-5ca9e54236e7-B.ogg",
+               "C": "clips/cfc223f7-4f5e-4e75-b0c1-5ca9e54236e7-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "engine:dexed",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "25  WATER GDN": {
+               "A": "clips/18a3de0e-2e62-4b37-ac42-ac2446d760a5-A.ogg",
+               "B": "clips/18a3de0e-2e62-4b37-ac42-ac2446d760a5-B.ogg",
+               "C": "clips/18a3de0e-2e62-4b37-ac42-ac2446d760a5-C.ogg",
+               "tags": [
+                  "ding",
+                  "engine:dexed",
+                  "glass"
+               ],
+               "ai-tagged": true
+            },
+            "26  WASP STING": {
+               "A": "clips/e9a1d22c-7fad-41c2-add9-f3223635a594-A.ogg",
+               "B": "clips/e9a1d22c-7fad-41c2-add9-f3223635a594-B.ogg",
+               "C": "clips/e9a1d22c-7fad-41c2-add9-f3223635a594-C.ogg",
+               "tags": [
+                  "bee, wasp",
+                  "engine:dexed",
+                  "fly, housefly",
+                  "insect",
+                  "mosquito",
+                  "wild animals"
+               ],
+               "ai-tagged": true
+            },
+            "27  LASER GUN": {
+               "A": "clips/df2705f9-da92-4d12-827a-94a6963e6707-A.ogg",
+               "B": "clips/df2705f9-da92-4d12-827a-94a6963e6707-B.ogg",
+               "C": "clips/df2705f9-da92-4d12-827a-94a6963e6707-C.ogg",
+               "tags": [
+                  "boing",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "28  DESCENT": {
+               "A": "clips/8310e5d4-32f9-4f1f-9d07-10ef687e5c28-A.ogg",
+               "B": "clips/8310e5d4-32f9-4f1f-9d07-10ef687e5c28-B.ogg",
+               "C": "clips/8310e5d4-32f9-4f1f-9d07-10ef687e5c28-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed",
+                  "siren"
+               ],
+               "ai-tagged": true
+            },
+            "29  OCTAVE WAR": {
+               "A": "clips/8162b4ae-7e7b-4619-a45c-87c37a728925-A.ogg",
+               "B": "clips/8162b4ae-7e7b-4619-a45c-87c37a728925-B.ogg",
+               "C": "clips/8162b4ae-7e7b-4619-a45c-87c37a728925-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "30  GRAND PRIX": {
+               "A": "clips/a3fb4d75-791b-48e9-9a7e-1d7338c8b870-A.ogg",
+               "B": "clips/a3fb4d75-791b-48e9-9a7e-1d7338c8b870-B.ogg",
+               "C": "clips/a3fb4d75-791b-48e9-9a7e-1d7338c8b870-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "31  ST.HELENS": {
+               "A": "clips/bb978710-ab11-4f71-9041-c49fd53c23c3-A.ogg",
+               "B": "clips/bb978710-ab11-4f71-9041-c49fd53c23c3-B.ogg",
+               "C": "clips/bb978710-ab11-4f71-9041-c49fd53c23c3-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "32  EXPLOSION": {
+               "A": "clips/9bdf4043-b324-4899-abec-86bf6b03e7d2-A.ogg",
+               "B": "clips/9bdf4043-b324-4899-abec-86bf6b03e7d2-B.ogg",
+               "C": "clips/9bdf4043-b324-4899-abec-86bf6b03e7d2-C.ogg",
+               "tags": [
+                  "arrow",
+                  "car",
+                  "engine:dexed",
+                  "road",
+                  "vehicle"
+               ],
+               "ai-tagged": true
+            }
+         },
+         "ROM3A": {
+            "01  FLUTE   1": {
+               "A": "clips/ca382db8-bbba-4ab3-9c7f-ebc15fff2fec-A.ogg",
+               "B": "clips/ca382db8-bbba-4ab3-9c7f-ebc15fff2fec-B.ogg",
+               "C": "clips/ca382db8-bbba-4ab3-9c7f-ebc15fff2fec-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "02  HARPSICH 1": {
+               "A": "clips/d6ad306a-1b08-4787-aa60-ababff48dbd9-A.ogg",
+               "B": "clips/d6ad306a-1b08-4787-aa60-ababff48dbd9-B.ogg",
+               "C": "clips/d6ad306a-1b08-4787-aa60-ababff48dbd9-C.ogg",
+               "tags": [
+                  "ding",
+                  "engine:dexed",
+                  "ringtone",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "03  STRG ENS 1": {
+               "A": "clips/c1c6357e-348b-4a21-baed-9d017a6b5a2d-A.ogg",
+               "B": "clips/c1c6357e-348b-4a21-baed-9d017a6b5a2d-B.ogg",
+               "C": "clips/c1c6357e-348b-4a21-baed-9d017a6b5a2d-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "04  BRIGHT BOW": {
+               "A": "clips/bcf6c554-513b-4dab-98c5-086c1434151f-A.ogg",
+               "B": "clips/bcf6c554-513b-4dab-98c5-086c1434151f-B.ogg",
+               "C": "clips/bcf6c554-513b-4dab-98c5-086c1434151f-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "05  BRASSHORNS": {
+               "A": "clips/3e78d983-6fdf-4a35-936e-1ccd2c697c15-A.ogg",
+               "B": "clips/3e78d983-6fdf-4a35-936e-1ccd2c697c15-B.ogg",
+               "C": "clips/3e78d983-6fdf-4a35-936e-1ccd2c697c15-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "06  BR TRUMPET": {
+               "A": "clips/d51a522a-de3c-4da7-b07c-7f37307aa000-A.ogg",
+               "B": "clips/d51a522a-de3c-4da7-b07c-7f37307aa000-B.ogg",
+               "C": "clips/d51a522a-de3c-4da7-b07c-7f37307aa000-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "07  MARIMBA": {
+               "A": "clips/f6860b64-06b6-4e62-bf9f-d17cfdb9f796-A.ogg",
+               "B": "clips/f6860b64-06b6-4e62-bf9f-d17cfdb9f796-B.ogg",
+               "C": "clips/f6860b64-06b6-4e62-bf9f-d17cfdb9f796-C.ogg",
+               "tags": [
+                  "ding",
+                  "engine:dexed",
+                  "glockenspiel",
+                  "mallet"
+               ],
+               "ai-tagged": true
+            },
+            "08  E.PIANO 1": {
+               "A": "clips/8d85c1a1-d515-424c-ae8f-0c2b1e00e0b1-A.ogg",
+               "B": "clips/8d85c1a1-d515-424c-ae8f-0c2b1e00e0b1-B.ogg",
+               "C": "clips/8d85c1a1-d515-424c-ae8f-0c2b1e00e0b1-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "09  PIANO   1": {
+               "A": "clips/186dc970-096f-40d5-ae16-26cc7f53973d-A.ogg",
+               "B": "clips/186dc970-096f-40d5-ae16-26cc7f53973d-B.ogg",
+               "C": "clips/186dc970-096f-40d5-ae16-26cc7f53973d-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed",
+                  "piano",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "10  PIPES   1": {
+               "A": "clips/b3c53d04-d866-417e-bc4b-9f571c8448a3-A.ogg",
+               "B": "clips/b3c53d04-d866-417e-bc4b-9f571c8448a3-B.ogg",
+               "C": "clips/b3c53d04-d866-417e-bc4b-9f571c8448a3-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "11  E.ORGAN 1": {
+               "A": "clips/abb276f1-887d-42ec-a2b3-460fd6e91af9-A.ogg",
+               "B": "clips/abb276f1-887d-42ec-a2b3-460fd6e91af9-B.ogg",
+               "C": "clips/abb276f1-887d-42ec-a2b3-460fd6e91af9-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "12  E.BASS  1": {
+               "A": "clips/1c586ba9-b70e-4e6b-a115-cfc59184d524-A.ogg",
+               "B": "clips/1c586ba9-b70e-4e6b-a115-cfc59184d524-B.ogg",
+               "C": "clips/1c586ba9-b70e-4e6b-a115-cfc59184d524-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "13  CLAV    1": {
+               "A": "clips/23fd55a1-ddb9-4e50-914f-0b68f52b493c-A.ogg",
+               "B": "clips/23fd55a1-ddb9-4e50-914f-0b68f52b493c-B.ogg",
+               "C": "clips/23fd55a1-ddb9-4e50-914f-0b68f52b493c-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "14  HARMONICA1": {
+               "A": "clips/6018e958-be8b-411d-a439-584cd4a6eeec-A.ogg",
+               "B": "clips/6018e958-be8b-411d-a439-584cd4a6eeec-B.ogg",
+               "C": "clips/6018e958-be8b-411d-a439-584cd4a6eeec-C.ogg",
+               "tags": [
+                  "accordion",
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "15  JAZZ GUIT1": {
+               "A": "clips/868c9688-38a1-414b-986c-9d1c4f470820-A.ogg",
+               "B": "clips/868c9688-38a1-414b-986c-9d1c4f470820-B.ogg",
+               "C": "clips/868c9688-38a1-414b-986c-9d1c4f470820-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "16  PRC SYNTH1": {
+               "A": "clips/f54830cb-be6b-432c-800b-d21fd634451b-A.ogg",
+               "B": "clips/f54830cb-be6b-432c-800b-d21fd634451b-B.ogg",
+               "C": "clips/f54830cb-be6b-432c-800b-d21fd634451b-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "17  SAX BC": {
+               "A": "clips/e09211f9-1662-4a95-b404-b9c8ff00f64d-A.ogg",
+               "B": "clips/e09211f9-1662-4a95-b404-b9c8ff00f64d-B.ogg",
+               "C": "clips/e09211f9-1662-4a95-b404-b9c8ff00f64d-C.ogg",
+               "tags": [
+                  "didgeridoo",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "18  FRETLESS 1": {
+               "A": "clips/bce2ca0e-6a4f-4d66-9f1a-0a26bff1982b-A.ogg",
+               "B": "clips/bce2ca0e-6a4f-4d66-9f1a-0a26bff1982b-B.ogg",
+               "C": "clips/bce2ca0e-6a4f-4d66-9f1a-0a26bff1982b-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar"
+               ],
+               "ai-tagged": true
+            },
+            "19  HARP    1": {
+               "A": "clips/94f91109-b945-4303-a515-e29e1badf154-A.ogg",
+               "B": "clips/94f91109-b945-4303-a515-e29e1badf154-B.ogg",
+               "C": "clips/94f91109-b945-4303-a515-e29e1badf154-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "harmonic",
+                  "sine wave",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "20  TIMPANI": {
+               "A": "clips/3d7cd1ab-e43c-4710-84d6-03832d71fc3f-A.ogg",
+               "B": "clips/3d7cd1ab-e43c-4710-84d6-03832d71fc3f-B.ogg",
+               "C": "clips/3d7cd1ab-e43c-4710-84d6-03832d71fc3f-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "21  HEAVYMETAL": {
+               "A": "clips/3294892d-6bcd-4099-999e-975e4523fd15-A.ogg",
+               "B": "clips/3294892d-6bcd-4099-999e-975e4523fd15-B.ogg",
+               "C": "clips/3294892d-6bcd-4099-999e-975e4523fd15-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "22  STEEL DRUM": {
+               "A": "clips/e2eec5f0-1ec4-4d62-a1d6-c2f739a5ed42-A.ogg",
+               "B": "clips/e2eec5f0-1ec4-4d62-a1d6-c2f739a5ed42-B.ogg",
+               "C": "clips/e2eec5f0-1ec4-4d62-a1d6-c2f739a5ed42-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "singing bowl",
+                  "tuner",
+                  "vibraphone"
+               ],
+               "ai-tagged": true
+            },
+            "23  SYN-LEAD 1": {
+               "A": "clips/31481bfa-1319-483b-be49-49642764737d-A.ogg",
+               "B": "clips/31481bfa-1319-483b-be49-49642764737d-B.ogg",
+               "C": "clips/31481bfa-1319-483b-be49-49642764737d-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "inside, small room"
+               ],
+               "ai-tagged": true
+            },
+            "24  VOICES BC": {
+               "A": "clips/f958cf29-3bf8-4d7b-950a-eb0a8d30e4d8-A.ogg",
+               "B": "clips/f958cf29-3bf8-4d7b-950a-eb0a8d30e4d8-B.ogg",
+               "C": "clips/f958cf29-3bf8-4d7b-950a-eb0a8d30e4d8-C.ogg",
+               "tags": [
+                  "distortion",
+                  "effects unit",
+                  "engine:dexed",
+                  "guitar",
+                  "noise"
+               ],
+               "ai-tagged": true
+            },
+            "25  CLAV ENS": {
+               "A": "clips/0bd3d4ec-75d8-4723-9af3-aad386b83796-A.ogg",
+               "B": "clips/0bd3d4ec-75d8-4723-9af3-aad386b83796-B.ogg",
+               "C": "clips/0bd3d4ec-75d8-4723-9af3-aad386b83796-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "26  LASERSWEEP": {
+               "A": "clips/9dc6a969-87df-4896-a61a-fb60f66d862f-A.ogg",
+               "B": "clips/9dc6a969-87df-4896-a61a-fb60f66d862f-B.ogg",
+               "C": "clips/9dc6a969-87df-4896-a61a-fb60f66d862f-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "27  TUB ERUPT": {
+               "A": "clips/b66213d2-62cf-4d12-85ed-e091abd471b9-A.ogg",
+               "B": "clips/b66213d2-62cf-4d12-85ed-e091abd471b9-B.ogg",
+               "C": "clips/b66213d2-62cf-4d12-85ed-e091abd471b9-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sine wave",
+                  "singing bowl",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "28  GRAND PRIX": {
+               "A": "clips/5a6a6b70-ff90-4658-aced-c5de12adc2f1-A.ogg",
+               "B": "clips/5a6a6b70-ff90-4658-aced-c5de12adc2f1-B.ogg",
+               "C": "clips/5a6a6b70-ff90-4658-aced-c5de12adc2f1-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "29  REFS WHISL": {
+               "A": "clips/af10a213-27b5-4ff2-873e-e7f94d3d523d-A.ogg",
+               "B": "clips/af10a213-27b5-4ff2-873e-e7f94d3d523d-B.ogg",
+               "C": "clips/af10a213-27b5-4ff2-873e-e7f94d3d523d-C.ogg",
+               "tags": [
+                  "alarm",
+                  "animal",
+                  "engine:dexed",
+                  "ringtone",
+                  "wild animals"
+               ],
+               "ai-tagged": true
+            },
+            "30  TRAIN": {
+               "A": "clips/32ed2c15-ad54-400f-b1dd-1d68e021ea26-A.ogg",
+               "B": "clips/32ed2c15-ad54-400f-b1dd-1d68e021ea26-B.ogg",
+               "C": "clips/32ed2c15-ad54-400f-b1dd-1d68e021ea26-C.ogg",
+               "tags": [
+                  "clang",
+                  "ding",
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "31  BRASS S H": {
+               "A": "clips/cc64f460-44a4-440e-a8e0-9fb66e557b76-A.ogg",
+               "B": "clips/cc64f460-44a4-440e-a8e0-9fb66e557b76-B.ogg",
+               "C": "clips/cc64f460-44a4-440e-a8e0-9fb66e557b76-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            }
+         },
+         "ROM3B": {
+            "01  PIANO   2": {
+               "A": "clips/9eee155e-bee4-4c9f-8f20-5a335f0daf8e-A.ogg",
+               "B": "clips/9eee155e-bee4-4c9f-8f20-5a335f0daf8e-B.ogg",
+               "C": "clips/9eee155e-bee4-4c9f-8f20-5a335f0daf8e-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "02  E.GRAND 1": {
+               "A": "clips/09fe9590-d609-4574-9014-2e3d48ba0cf1-A.ogg",
+               "B": "clips/09fe9590-d609-4574-9014-2e3d48ba0cf1-B.ogg",
+               "C": "clips/09fe9590-d609-4574-9014-2e3d48ba0cf1-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "03  E.GRAND 2": {
+               "A": "clips/b49f10ff-dfd6-4631-9947-df5b32d91d43-A.ogg",
+               "B": "clips/b49f10ff-dfd6-4631-9947-df5b32d91d43-B.ogg",
+               "C": "clips/b49f10ff-dfd6-4631-9947-df5b32d91d43-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "04  HONKY TONK": {
+               "A": "clips/53f6fdc4-88c0-4d14-b937-25bc9869ff36-A.ogg",
+               "B": "clips/53f6fdc4-88c0-4d14-b937-25bc9869ff36-B.ogg",
+               "C": "clips/53f6fdc4-88c0-4d14-b937-25bc9869ff36-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "05  E.PIANO 2": {
+               "A": "clips/271b923b-2e95-4f6b-bb9f-ea5fc689a846-A.ogg",
+               "B": "clips/271b923b-2e95-4f6b-bb9f-ea5fc689a846-B.ogg",
+               "C": "clips/271b923b-2e95-4f6b-bb9f-ea5fc689a846-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "06  E.PIANO 3": {
+               "A": "clips/b643d570-8c02-42e9-883b-b09327ecf861-A.ogg",
+               "B": "clips/b643d570-8c02-42e9-883b-b09327ecf861-B.ogg",
+               "C": "clips/b643d570-8c02-42e9-883b-b09327ecf861-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "07  E.PIANO 4": {
+               "A": "clips/b37cb1b9-a044-42db-ade8-5c88865e922e-A.ogg",
+               "B": "clips/b37cb1b9-a044-42db-ade8-5c88865e922e-B.ogg",
+               "C": "clips/b37cb1b9-a044-42db-ade8-5c88865e922e-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "08  CELESTE": {
+               "A": "clips/ef1cf50b-305f-4a72-90c8-42a7d3c75704-A.ogg",
+               "B": "clips/ef1cf50b-305f-4a72-90c8-42a7d3c75704-B.ogg",
+               "C": "clips/ef1cf50b-305f-4a72-90c8-42a7d3c75704-C.ogg",
+               "tags": [
+                  "ding",
+                  "engine:dexed",
+                  "jingle, tinkle"
+               ],
+               "ai-tagged": true
+            },
+            "09  FUNK CLAV": {
+               "A": "clips/1e01bf0c-5553-4c62-8cf9-87b699d3430c-A.ogg",
+               "B": "clips/1e01bf0c-5553-4c62-8cf9-87b699d3430c-B.ogg",
+               "C": "clips/1e01bf0c-5553-4c62-8cf9-87b699d3430c-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "10  CLAV ENS 2": {
+               "A": "clips/447951a9-4f31-4b8e-b83c-a80499eeae34-A.ogg",
+               "B": "clips/447951a9-4f31-4b8e-b83c-a80499eeae34-B.ogg",
+               "C": "clips/447951a9-4f31-4b8e-b83c-a80499eeae34-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "11  PERC CLAV": {
+               "A": "clips/f1eec6e4-2b19-405b-8e1a-2ce1eef66d0b-A.ogg",
+               "B": "clips/f1eec6e4-2b19-405b-8e1a-2ce1eef66d0b-B.ogg",
+               "C": "clips/f1eec6e4-2b19-405b-8e1a-2ce1eef66d0b-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "12  HARPSICH 2": {
+               "A": "clips/41d7c3e5-32db-4048-b231-2501a1be37cf-A.ogg",
+               "B": "clips/41d7c3e5-32db-4048-b231-2501a1be37cf-B.ogg",
+               "C": "clips/41d7c3e5-32db-4048-b231-2501a1be37cf-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed",
+                  "ringtone",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "13  E.ORGAN 2": {
+               "A": "clips/ed0f05fc-c44f-4737-a90c-f19241fc61ca-A.ogg",
+               "B": "clips/ed0f05fc-c44f-4737-a90c-f19241fc61ca-B.ogg",
+               "C": "clips/ed0f05fc-c44f-4737-a90c-f19241fc61ca-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "14  E.ORGAN 3": {
+               "A": "clips/60ad33da-1b5f-487a-863d-2cb5decec3a4-A.ogg",
+               "B": "clips/60ad33da-1b5f-487a-863d-2cb5decec3a4-B.ogg",
+               "C": "clips/60ad33da-1b5f-487a-863d-2cb5decec3a4-C.ogg",
+               "tags": [
+                  "busy signal",
+                  "engine:dexed",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "15  60-S ORGAN": {
+               "A": "clips/373ae1b8-2f4a-46c2-b5ae-82d351acdb2b-A.ogg",
+               "B": "clips/373ae1b8-2f4a-46c2-b5ae-82d351acdb2b-B.ogg",
+               "C": "clips/373ae1b8-2f4a-46c2-b5ae-82d351acdb2b-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "16  PIPES   2": {
+               "A": "clips/cd56b25f-e5d5-4b4b-81a4-ef6bb4e6604f-A.ogg",
+               "B": "clips/cd56b25f-e5d5-4b4b-81a4-ef6bb4e6604f-B.ogg",
+               "C": "clips/cd56b25f-e5d5-4b4b-81a4-ef6bb4e6604f-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "17  PIPES   3": {
+               "A": "clips/955a1ff9-9aef-4946-a1f2-8b898857be99-A.ogg",
+               "B": "clips/955a1ff9-9aef-4946-a1f2-8b898857be99-B.ogg",
+               "C": "clips/955a1ff9-9aef-4946-a1f2-8b898857be99-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "18  CALIOPE": {
+               "A": "clips/8d6dc957-fddf-4303-87a4-57d2a87b0586-A.ogg",
+               "B": "clips/8d6dc957-fddf-4303-87a4-57d2a87b0586-B.ogg",
+               "C": "clips/8d6dc957-fddf-4303-87a4-57d2a87b0586-C.ogg",
+               "tags": [
+                  "bell",
+                  "engine:dexed",
+                  "singing bowl",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "19  ACCORDION": {
+               "A": "clips/3d1c01a5-35e9-4a2b-9241-0e76e3136c0a-A.ogg",
+               "B": "clips/3d1c01a5-35e9-4a2b-9241-0e76e3136c0a-B.ogg",
+               "C": "clips/3d1c01a5-35e9-4a2b-9241-0e76e3136c0a-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "20  TOY PIANO": {
+               "A": "clips/c85fad48-31b9-463f-bf43-af9c5fb0416b-A.ogg",
+               "B": "clips/c85fad48-31b9-463f-bf43-af9c5fb0416b-B.ogg",
+               "C": "clips/c85fad48-31b9-463f-bf43-af9c5fb0416b-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "glockenspiel",
+                  "mallet",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "21  SITAR": {
+               "A": "clips/a7148827-5206-44cd-b751-b7a4a17a9c85-A.ogg",
+               "B": "clips/a7148827-5206-44cd-b751-b7a4a17a9c85-B.ogg",
+               "C": "clips/a7148827-5206-44cd-b751-b7a4a17a9c85-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "honk",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "22  KOTO": {
+               "A": "clips/5beed932-2c6a-4691-9fc2-25a9856d46d5-A.ogg",
+               "B": "clips/5beed932-2c6a-4691-9fc2-25a9856d46d5-B.ogg",
+               "C": "clips/5beed932-2c6a-4691-9fc2-25a9856d46d5-C.ogg",
+               "tags": [
+                  "cowbell",
+                  "ding",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "23  JAZZ GUIT2": {
+               "A": "clips/f954c778-86ca-4922-87ef-5090fef96d41-A.ogg",
+               "B": "clips/f954c778-86ca-4922-87ef-5090fef96d41-B.ogg",
+               "C": "clips/f954c778-86ca-4922-87ef-5090fef96d41-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "singing bowl",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "24  SPANISHGTR": {
+               "A": "clips/38137468-1dfd-456f-8673-145722ae82d3-A.ogg",
+               "B": "clips/38137468-1dfd-456f-8673-145722ae82d3-B.ogg",
+               "C": "clips/38137468-1dfd-456f-8673-145722ae82d3-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "25  FOLK GUIT": {
+               "A": "clips/1611d641-6f57-494c-b7ea-cda0e274434a-A.ogg",
+               "B": "clips/1611d641-6f57-494c-b7ea-cda0e274434a-B.ogg",
+               "C": "clips/1611d641-6f57-494c-b7ea-cda0e274434a-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "26  LUTE": {
+               "A": "clips/ba8a92a8-d133-4241-8bdc-ba595103fa59-A.ogg",
+               "B": "clips/ba8a92a8-d133-4241-8bdc-ba595103fa59-B.ogg",
+               "C": "clips/ba8a92a8-d133-4241-8bdc-ba595103fa59-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "mallet",
+                  "singing bowl",
+                  "vibraphone"
+               ],
+               "ai-tagged": true
+            },
+            "27  BANJO": {
+               "A": "clips/2321c5e3-1216-403f-8b04-e63ca6116b4c-A.ogg",
+               "B": "clips/2321c5e3-1216-403f-8b04-e63ca6116b4c-B.ogg",
+               "C": "clips/2321c5e3-1216-403f-8b04-e63ca6116b4c-C.ogg",
+               "tags": [
+                  "alarm",
+                  "ding",
+                  "engine:dexed",
+                  "honk"
+               ],
+               "ai-tagged": true
+            },
+            "28  CLAS.GUIT": {
+               "A": "clips/3ebeb971-0e33-4c68-9f87-5736d318322d-A.ogg",
+               "B": "clips/3ebeb971-0e33-4c68-9f87-5736d318322d-B.ogg",
+               "C": "clips/3ebeb971-0e33-4c68-9f87-5736d318322d-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "29  HARP    2": {
+               "A": "clips/562c99b3-db1b-4b9a-a075-4d4b7345d6ed-A.ogg",
+               "B": "clips/562c99b3-db1b-4b9a-a075-4d4b7345d6ed-B.ogg",
+               "C": "clips/562c99b3-db1b-4b9a-a075-4d4b7345d6ed-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "mallet",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "30  E.BASS  2": {
+               "A": "clips/7c3835e3-7459-48df-aa8b-826c5e8d738e-A.ogg",
+               "B": "clips/7c3835e3-7459-48df-aa8b-826c5e8d738e-B.ogg",
+               "C": "clips/7c3835e3-7459-48df-aa8b-826c5e8d738e-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "31  FRETLESS 2": {
+               "A": "clips/325c1b12-5fae-4605-b6b2-b1e58eac1f79-A.ogg",
+               "B": "clips/325c1b12-5fae-4605-b6b2-b1e58eac1f79-B.ogg",
+               "C": "clips/325c1b12-5fae-4605-b6b2-b1e58eac1f79-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "double bass",
+                  "engine:dexed",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "32  PLUCK BASS": {
+               "A": "clips/169eb50a-3726-42ac-ae12-cb820b174c0f-A.ogg",
+               "B": "clips/169eb50a-3726-42ac-ae12-cb820b174c0f-B.ogg",
+               "C": "clips/169eb50a-3726-42ac-ae12-cb820b174c0f-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            }
+         },
+         "ROM4A": {
+            "01  PICCOLO": {
+               "A": "clips/ffd3b315-6107-463c-8dca-a85dd2a342cb-A.ogg",
+               "B": "clips/ffd3b315-6107-463c-8dca-a85dd2a342cb-B.ogg",
+               "C": "clips/ffd3b315-6107-463c-8dca-a85dd2a342cb-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "busy signal",
+                  "engine:dexed",
+                  "sine wave",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "02  FLUTE   2": {
+               "A": "clips/b5f34bbf-970f-4a5a-8490-71e508bf655b-A.ogg",
+               "B": "clips/b5f34bbf-970f-4a5a-8490-71e508bf655b-B.ogg",
+               "C": "clips/b5f34bbf-970f-4a5a-8490-71e508bf655b-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "03  OBOE": {
+               "A": "clips/63276a5d-0087-4459-bf5c-21b984b764de-A.ogg",
+               "B": "clips/63276a5d-0087-4459-bf5c-21b984b764de-B.ogg",
+               "C": "clips/63276a5d-0087-4459-bf5c-21b984b764de-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed",
+                  "siren",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "04  CLARINET": {
+               "A": "clips/5e57f90f-580b-4aa3-ab0e-49d3d11a2ccc-A.ogg",
+               "B": "clips/5e57f90f-580b-4aa3-ab0e-49d3d11a2ccc-B.ogg",
+               "C": "clips/5e57f90f-580b-4aa3-ab0e-49d3d11a2ccc-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "05  BASSOON": {
+               "A": "clips/08e3fa96-6402-4c61-a1fb-d2c0c13f4558-A.ogg",
+               "B": "clips/08e3fa96-6402-4c61-a1fb-d2c0c13f4558-B.ogg",
+               "C": "clips/08e3fa96-6402-4c61-a1fb-d2c0c13f4558-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "06  PAN FLUTE": {
+               "A": "clips/e9e54324-7725-4db4-bceb-8d556359d524-A.ogg",
+               "B": "clips/e9e54324-7725-4db4-bceb-8d556359d524-B.ogg",
+               "C": "clips/e9e54324-7725-4db4-bceb-8d556359d524-C.ogg",
+               "tags": [
+                  "alarm",
+                  "busy signal",
+                  "dial tone",
+                  "engine:dexed",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "07  LEAD BRASS": {
+               "A": "clips/a7d2692c-2b57-4e07-8656-f9e319d2a11b-A.ogg",
+               "B": "clips/a7d2692c-2b57-4e07-8656-f9e319d2a11b-B.ogg",
+               "C": "clips/a7d2692c-2b57-4e07-8656-f9e319d2a11b-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed",
+                  "trombone",
+                  "trumpet"
+               ],
+               "ai-tagged": true
+            },
+            "08  HORNS": {
+               "A": "clips/fc1f1985-a823-4dd4-9975-ec3894d6cbc6-A.ogg",
+               "B": "clips/fc1f1985-a823-4dd4-9975-ec3894d6cbc6-B.ogg",
+               "C": "clips/fc1f1985-a823-4dd4-9975-ec3894d6cbc6-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar"
+               ],
+               "ai-tagged": true
+            },
+            "09  SOLO TBONE": {
+               "A": "clips/1ffd5947-33ce-4f1a-a920-1d1a9f904c1c-A.ogg",
+               "B": "clips/1ffd5947-33ce-4f1a-a920-1d1a9f904c1c-B.ogg",
+               "C": "clips/1ffd5947-33ce-4f1a-a920-1d1a9f904c1c-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "10  BRASS BC": {
+               "A": "clips/1023b571-322b-4ae0-996e-ee39ad9a21a6-A.ogg",
+               "B": "clips/1023b571-322b-4ae0-996e-ee39ad9a21a6-B.ogg",
+               "C": "clips/1023b571-322b-4ae0-996e-ee39ad9a21a6-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "11  BRASS 5THS": {
+               "A": "clips/5e5ad01d-333c-41b9-bcbd-fc740d4eb049-A.ogg",
+               "B": "clips/5e5ad01d-333c-41b9-bcbd-fc740d4eb049-B.ogg",
+               "C": "clips/5e5ad01d-333c-41b9-bcbd-fc740d4eb049-C.ogg",
+               "tags": [
+                  "distortion",
+                  "effects unit",
+                  "engine:dexed",
+                  "guitar"
+               ],
+               "ai-tagged": true
+            },
+            "12  SYNTHBRASS": {
+               "A": "clips/3eb97fd0-f508-4fc1-ad39-94bf80ab9aab-A.ogg",
+               "B": "clips/3eb97fd0-f508-4fc1-ad39-94bf80ab9aab-B.ogg",
+               "C": "clips/3eb97fd0-f508-4fc1-ad39-94bf80ab9aab-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "13  STRG QRT 1": {
+               "A": "clips/13833d98-564b-4c9c-8e48-e727dc629fd0-A.ogg",
+               "B": "clips/13833d98-564b-4c9c-8e48-e727dc629fd0-B.ogg",
+               "C": "clips/13833d98-564b-4c9c-8e48-e727dc629fd0-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "14  STRG ENS 2": {
+               "A": "clips/f1806ae7-c2cf-4a29-bacb-da52067fd386-A.ogg",
+               "B": "clips/f1806ae7-c2cf-4a29-bacb-da52067fd386-B.ogg",
+               "C": "clips/f1806ae7-c2cf-4a29-bacb-da52067fd386-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "15  VIOLA SECN": {
+               "A": "clips/d7c69533-fd23-459b-8690-cdb14d97e62b-A.ogg",
+               "B": "clips/d7c69533-fd23-459b-8690-cdb14d97e62b-B.ogg",
+               "C": "clips/d7c69533-fd23-459b-8690-cdb14d97e62b-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "16  STRGS LOW": {
+               "A": "clips/86cd73c3-c72d-46a7-b167-f64bf95bec75-A.ogg",
+               "B": "clips/86cd73c3-c72d-46a7-b167-f64bf95bec75-B.ogg",
+               "C": "clips/86cd73c3-c72d-46a7-b167-f64bf95bec75-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "17  HIGH STRGS": {
+               "A": "clips/f069df42-329a-4308-a219-e288ecd2a896-A.ogg",
+               "B": "clips/f069df42-329a-4308-a219-e288ecd2a896-B.ogg",
+               "C": "clips/f069df42-329a-4308-a219-e288ecd2a896-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "18  PIZZ STGS": {
+               "A": "clips/b5652d52-ddb1-41bf-8d9b-3c4680514a6b-A.ogg",
+               "B": "clips/b5652d52-ddb1-41bf-8d9b-3c4680514a6b-B.ogg",
+               "C": "clips/b5652d52-ddb1-41bf-8d9b-3c4680514a6b-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "ding",
+                  "engine:dexed",
+                  "ping",
+                  "plop"
+               ],
+               "ai-tagged": true
+            },
+            "19  STG CRSNDO": {
+               "A": "clips/a32ef83f-4038-4f1f-a644-c79bb81a24ab-A.ogg",
+               "B": "clips/a32ef83f-4038-4f1f-a644-c79bb81a24ab-B.ogg",
+               "C": "clips/a32ef83f-4038-4f1f-a644-c79bb81a24ab-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano"
+               ],
+               "ai-tagged": true
+            },
+            "20  STGS 5THS": {
+               "A": "clips/4b7707d4-b404-44cf-adbe-99e15e562d07-A.ogg",
+               "B": "clips/4b7707d4-b404-44cf-adbe-99e15e562d07-B.ogg",
+               "C": "clips/4b7707d4-b404-44cf-adbe-99e15e562d07-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "21  BELLS": {
+               "A": "clips/3f2bccb6-dfad-487e-a45d-d1338630a58a-A.ogg",
+               "B": "clips/3f2bccb6-dfad-487e-a45d-d1338630a58a-B.ogg",
+               "C": "clips/3f2bccb6-dfad-487e-a45d-d1338630a58a-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "piano",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "22  TUB BELLS": {
+               "A": "clips/68b5bf06-bc75-4a0c-be0c-98a0ad89571f-A.ogg",
+               "B": "clips/68b5bf06-bc75-4a0c-be0c-98a0ad89571f-B.ogg",
+               "C": "clips/68b5bf06-bc75-4a0c-be0c-98a0ad89571f-C.ogg",
+               "tags": [
+                  "bell",
+                  "church bell",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "23  RECORDERS": {
+               "A": "clips/28fe856a-d924-4b17-b4ab-de30afecfb7d-A.ogg",
+               "B": "clips/28fe856a-d924-4b17-b4ab-de30afecfb7d-B.ogg",
+               "C": "clips/28fe856a-d924-4b17-b4ab-de30afecfb7d-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sine wave"
+               ],
+               "ai-tagged": true
+            },
+            "24  CHIMES": {
+               "A": "clips/28f94966-9f46-4e3e-a3ed-bcf275a84e9f-A.ogg",
+               "B": "clips/28f94966-9f46-4e3e-a3ed-bcf275a84e9f-B.ogg",
+               "C": "clips/28f94966-9f46-4e3e-a3ed-bcf275a84e9f-C.ogg",
+               "tags": [
+                  "ding",
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "25  VOICES": {
+               "A": "clips/8f6a5855-707a-4a73-bc91-c562c64845a5-A.ogg",
+               "B": "clips/8f6a5855-707a-4a73-bc91-c562c64845a5-B.ogg",
+               "C": "clips/8f6a5855-707a-4a73-bc91-c562c64845a5-C.ogg",
+               "tags": [
+                  "effects unit",
+                  "engine:dexed",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            },
+            "26  XYLOPHONE": {
+               "A": "clips/1ef6ba0f-ec65-4676-b36a-f3e7c9f3b10a-A.ogg",
+               "B": "clips/1ef6ba0f-ec65-4676-b36a-f3e7c9f3b10a-B.ogg",
+               "C": "clips/1ef6ba0f-ec65-4676-b36a-f3e7c9f3b10a-C.ogg",
+               "tags": [
+                  "clang",
+                  "ding",
+                  "engine:dexed",
+                  "glass",
+                  "jingle, tinkle"
+               ],
+               "ai-tagged": true
+            },
+            "27  COWBELL": {
+               "A": "clips/4a2e1ad5-e186-4609-8aee-1b4910f2f0bb-A.ogg",
+               "B": "clips/4a2e1ad5-e186-4609-8aee-1b4910f2f0bb-B.ogg",
+               "C": "clips/4a2e1ad5-e186-4609-8aee-1b4910f2f0bb-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "clang",
+                  "ding",
+                  "engine:dexed",
+                  "explosion"
+               ],
+               "ai-tagged": true
+            },
+            "28  WOOD BLOCK": {
+               "A": "clips/db485ef6-3a70-44bc-962e-4ae95d4c5237-A.ogg",
+               "B": "clips/db485ef6-3a70-44bc-962e-4ae95d4c5237-B.ogg",
+               "C": "clips/db485ef6-3a70-44bc-962e-4ae95d4c5237-C.ogg",
+               "tags": [
+                  "chink, clink",
+                  "ding",
+                  "engine:dexed",
+                  "glass",
+                  "plop"
+               ],
+               "ai-tagged": true
+            },
+            "29  FLEXATONE": {
+               "A": "clips/e24dfd83-7fb8-4c9d-a5d5-dd4a8fb57539-A.ogg",
+               "B": "clips/e24dfd83-7fb8-4c9d-a5d5-dd4a8fb57539-B.ogg",
+               "C": "clips/e24dfd83-7fb8-4c9d-a5d5-dd4a8fb57539-C.ogg",
+               "tags": [
+                  "boing",
+                  "engine:dexed",
+                  "plop",
+                  "theremin"
+               ],
+               "ai-tagged": true
+            },
+            "30  LOG DRUM": {
+               "A": "clips/b3050449-dd74-4675-aaf2-ea93e7f99619-A.ogg",
+               "B": "clips/b3050449-dd74-4675-aaf2-ea93e7f99619-B.ogg",
+               "C": "clips/b3050449-dd74-4675-aaf2-ea93e7f99619-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "31  GLOKENSPL": {
+               "A": "clips/4a178a20-bae4-4391-8336-44b06e227c41-A.ogg",
+               "B": "clips/4a178a20-bae4-4391-8336-44b06e227c41-B.ogg",
+               "C": "clips/4a178a20-bae4-4391-8336-44b06e227c41-C.ogg",
+               "tags": [
+                  "ding",
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed",
+                  "glockenspiel"
+               ],
+               "ai-tagged": true
+            },
+            "32  VIBE": {
+               "A": "clips/8e5bab36-cdf2-452a-a64e-b96f70c4c87f-A.ogg",
+               "B": "clips/8e5bab36-cdf2-452a-a64e-b96f70c4c87f-B.ogg",
+               "C": "clips/8e5bab36-cdf2-452a-a64e-b96f70c4c87f-C.ogg",
+               "tags": [
+                  "bell",
+                  "chime",
+                  "engine:dexed",
+                  "singing bowl"
+               ],
+               "ai-tagged": true
+            }
+         },
+         "ROM4B": {
+            "01  CLAV-E.PNO": {
+               "A": "clips/b7133ddb-a923-43a1-b637-641fa1e2f8dc-A.ogg",
+               "B": "clips/b7133ddb-a923-43a1-b637-641fa1e2f8dc-B.ogg",
+               "C": "clips/b7133ddb-a923-43a1-b637-641fa1e2f8dc-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "02  PERC BRASS": {
+               "A": "clips/19577f12-f6ec-4b38-a8b8-e1a318c6a86c-A.ogg",
+               "B": "clips/19577f12-f6ec-4b38-a8b8-e1a318c6a86c-B.ogg",
+               "C": "clips/19577f12-f6ec-4b38-a8b8-e1a318c6a86c-C.ogg",
+               "tags": [
+                  "effects unit",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "03  PRC SYNTH2": {
+               "A": "clips/5bfc6a69-cfb6-4333-b3af-86c05c16df7d-A.ogg",
+               "B": "clips/5bfc6a69-cfb6-4333-b3af-86c05c16df7d-B.ogg",
+               "C": "clips/5bfc6a69-cfb6-4333-b3af-86c05c16df7d-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "04  HARPSI-STG": {
+               "A": "clips/7a9c3855-e00f-4492-b35d-3d8612f946d7-A.ogg",
+               "B": "clips/7a9c3855-e00f-4492-b35d-3d8612f946d7-B.ogg",
+               "C": "clips/7a9c3855-e00f-4492-b35d-3d8612f946d7-C.ogg",
+               "tags": [
+                  "clang",
+                  "ding",
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "05  CHIME-STRG": {
+               "A": "clips/2034ed6f-8545-41f1-964c-3706079f53b7-A.ogg",
+               "B": "clips/2034ed6f-8545-41f1-964c-3706079f53b7-B.ogg",
+               "C": "clips/2034ed6f-8545-41f1-964c-3706079f53b7-C.ogg",
+               "tags": [
+                  "bass guitar",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "06  HARP-FLUTE": {
+               "A": "clips/39badf6a-881b-471c-bb52-3fca4444ea0a-A.ogg",
+               "B": "clips/39badf6a-881b-471c-bb52-3fca4444ea0a-B.ogg",
+               "C": "clips/39badf6a-881b-471c-bb52-3fca4444ea0a-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed",
+                  "foghorn"
+               ],
+               "ai-tagged": true
+            },
+            "07  BELL-FLUTE": {
+               "A": "clips/4f9c9137-0eed-4ecf-8359-91be1f1a960e-A.ogg",
+               "B": "clips/4f9c9137-0eed-4ecf-8359-91be1f1a960e-B.ogg",
+               "C": "clips/4f9c9137-0eed-4ecf-8359-91be1f1a960e-C.ogg",
+               "tags": [
+                  "ding-dong",
+                  "doorbell",
+                  "engine:dexed",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "08  STRG-CHIME": {
+               "A": "clips/47643353-03a2-4731-a3e1-5e202d0676e3-A.ogg",
+               "B": "clips/47643353-03a2-4731-a3e1-5e202d0676e3-B.ogg",
+               "C": "clips/47643353-03a2-4731-a3e1-5e202d0676e3-C.ogg",
+               "tags": [
+                  "brass instrument",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "09  STRG-MARIM": {
+               "A": "clips/83e270ec-6b95-4495-a726-ebea941dbadc-A.ogg",
+               "B": "clips/83e270ec-6b95-4495-a726-ebea941dbadc-B.ogg",
+               "C": "clips/83e270ec-6b95-4495-a726-ebea941dbadc-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "hum",
+                  "mains hum",
+                  "noise"
+               ],
+               "ai-tagged": true
+            },
+            "10  STRG-PIZZT": {
+               "A": "clips/bf81cf7e-aede-4b44-9d81-6af6f25de948-A.ogg",
+               "B": "clips/bf81cf7e-aede-4b44-9d81-6af6f25de948-B.ogg",
+               "C": "clips/bf81cf7e-aede-4b44-9d81-6af6f25de948-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "hum",
+                  "noise"
+               ],
+               "ai-tagged": true
+            },
+            "11  ORCHESTRA": {
+               "A": "clips/bb349a8c-f968-4f92-b833-ac383fd6ff36-A.ogg",
+               "B": "clips/bb349a8c-f968-4f92-b833-ac383fd6ff36-B.ogg",
+               "C": "clips/bb349a8c-f968-4f92-b833-ac383fd6ff36-C.ogg",
+               "tags": [
+                  "effects unit",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "12  LEAD GUITR": {
+               "A": "clips/9c6af984-ef9b-439c-b32f-825e1cc6a040-A.ogg",
+               "B": "clips/9c6af984-ef9b-439c-b32f-825e1cc6a040-B.ogg",
+               "C": "clips/9c6af984-ef9b-439c-b32f-825e1cc6a040-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "13  PIANO-BRS": {
+               "A": "clips/042359de-5181-4612-89d7-90f3d32d1086-A.ogg",
+               "B": "clips/042359de-5181-4612-89d7-90f3d32d1086-B.ogg",
+               "C": "clips/042359de-5181-4612-89d7-90f3d32d1086-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "guitar",
+                  "string pluck",
+                  "tuner"
+               ],
+               "ai-tagged": true
+            },
+            "14  BRS-CHIME": {
+               "A": "clips/808438a3-c579-49aa-b67d-6f508c0603ad-A.ogg",
+               "B": "clips/808438a3-c579-49aa-b67d-6f508c0603ad-B.ogg",
+               "C": "clips/808438a3-c579-49aa-b67d-6f508c0603ad-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "sonar"
+               ],
+               "ai-tagged": true
+            },
+            "15  B.DRM-SNAR": {
+               "A": "clips/97211439-e61d-4684-a628-b526d5b1195e-A.ogg",
+               "B": "clips/97211439-e61d-4684-a628-b526d5b1195e-B.ogg",
+               "C": "clips/97211439-e61d-4684-a628-b526d5b1195e-C.ogg",
+               "tags": [
+                  "drum",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "16  E.P-BRS BC": {
+               "A": "clips/7d2ec0eb-d994-456c-969e-2a2206e2a1a3-A.ogg",
+               "B": "clips/7d2ec0eb-d994-456c-969e-2a2206e2a1a3-B.ogg",
+               "C": "clips/7d2ec0eb-d994-456c-969e-2a2206e2a1a3-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "17  ORG-BRS BC": {
+               "A": "clips/c0a2d263-c118-420b-bbb1-31879fcf6901-A.ogg",
+               "B": "clips/c0a2d263-c118-420b-bbb1-31879fcf6901-B.ogg",
+               "C": "clips/c0a2d263-c118-420b-bbb1-31879fcf6901-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "18  CLV-BRS BC": {
+               "A": "clips/599a3426-f2cc-4f3e-a20e-adf70d0ff61e-A.ogg",
+               "B": "clips/599a3426-f2cc-4f3e-a20e-adf70d0ff61e-B.ogg",
+               "C": "clips/599a3426-f2cc-4f3e-a20e-adf70d0ff61e-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "19  WHISTLES": {
+               "A": "clips/2da97f62-2f75-4391-8e04-2c1f721320f7-A.ogg",
+               "B": "clips/2da97f62-2f75-4391-8e04-2c1f721320f7-B.ogg",
+               "C": "clips/2da97f62-2f75-4391-8e04-2c1f721320f7-C.ogg",
+               "tags": [
+                  "busy signal",
+                  "engine:dexed",
+                  "sine wave"
+               ],
+               "ai-tagged": true
+            },
+            "20  FILTER SWP": {
+               "A": "clips/3dd3f8ea-00c2-4385-9b6f-74ea63ee3c72-A.ogg",
+               "B": "clips/3dd3f8ea-00c2-4385-9b6f-74ea63ee3c72-B.ogg",
+               "C": "clips/3dd3f8ea-00c2-4385-9b6f-74ea63ee3c72-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "string pluck"
+               ],
+               "ai-tagged": true
+            },
+            "21  FUNKY RISE": {
+               "A": "clips/bf1dab1e-04a5-4656-849f-c5fe3ae7dee4-A.ogg",
+               "B": "clips/bf1dab1e-04a5-4656-849f-c5fe3ae7dee4-B.ogg",
+               "C": "clips/bf1dab1e-04a5-4656-849f-c5fe3ae7dee4-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "22  WILD BOAR": {
+               "A": "clips/812fa103-4e64-4530-9f95-791c8588fb4a-A.ogg",
+               "B": "clips/812fa103-4e64-4530-9f95-791c8588fb4a-B.ogg",
+               "C": "clips/812fa103-4e64-4530-9f95-791c8588fb4a-C.ogg",
+               "tags": [
+                  "engine:dexed",
+                  "fart"
+               ],
+               "ai-tagged": true
+            },
+            "23  SHIMMER": {
+               "A": "clips/efad16e8-e623-4515-84f6-2944f4e13494-A.ogg",
+               "B": "clips/efad16e8-e623-4515-84f6-2944f4e13494-B.ogg",
+               "C": "clips/efad16e8-e623-4515-84f6-2944f4e13494-C.ogg",
+               "tags": [
+                  "beep, bleep",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "24  EVOLUTION": {
+               "A": "clips/79b6f636-52a3-42ff-bf8a-106558f7aba6-A.ogg",
+               "B": "clips/79b6f636-52a3-42ff-bf8a-106558f7aba6-B.ogg",
+               "C": "clips/79b6f636-52a3-42ff-bf8a-106558f7aba6-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "25  WATER GDN": {
+               "A": "clips/ea6771e0-6e30-48ae-af67-d165a23d0a70-A.ogg",
+               "B": "clips/ea6771e0-6e30-48ae-af67-d165a23d0a70-B.ogg",
+               "C": "clips/ea6771e0-6e30-48ae-af67-d165a23d0a70-C.ogg",
+               "tags": [
+                  "chime",
+                  "engine:dexed",
+                  "glass"
+               ],
+               "ai-tagged": true
+            },
+            "26  WASP STING": {
+               "A": "clips/dfb577e3-955c-46d4-97a7-95571967ef6a-A.ogg",
+               "B": "clips/dfb577e3-955c-46d4-97a7-95571967ef6a-B.ogg",
+               "C": "clips/dfb577e3-955c-46d4-97a7-95571967ef6a-C.ogg",
+               "tags": [
+                  "bee, wasp",
+                  "engine:dexed",
+                  "fly, housefly",
+                  "insect",
+                  "mosquito",
+                  "wild animals"
+               ],
+               "ai-tagged": true
+            },
+            "27  MULTI NOTE": {
+               "A": "clips/cdbf161c-45d4-48df-9d16-81a49ff2846a-A.ogg",
+               "B": "clips/cdbf161c-45d4-48df-9d16-81a49ff2846a-B.ogg",
+               "C": "clips/cdbf161c-45d4-48df-9d16-81a49ff2846a-C.ogg",
+               "tags": [
+                  "electric piano",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "28  DESCENT": {
+               "A": "clips/e9079ace-29c2-42a8-8fe7-55492e36f839-A.ogg",
+               "B": "clips/e9079ace-29c2-42a8-8fe7-55492e36f839-B.ogg",
+               "C": "clips/e9079ace-29c2-42a8-8fe7-55492e36f839-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "29  OCTAVE WAR": {
+               "A": "clips/3ab9687c-ffd5-48e3-8b7e-9c72ad862ec7-A.ogg",
+               "B": "clips/3ab9687c-ffd5-48e3-8b7e-9c72ad862ec7-B.ogg",
+               "C": "clips/3ab9687c-ffd5-48e3-8b7e-9c72ad862ec7-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "30  ..GOTCHA..": {
+               "A": "clips/393e1ffe-9060-4e11-b648-f302bd2ee407-A.ogg",
+               "B": "clips/393e1ffe-9060-4e11-b648-f302bd2ee407-B.ogg",
+               "C": "clips/393e1ffe-9060-4e11-b648-f302bd2ee407-C.ogg",
+               "tags": [
+                  "alarm",
+                  "engine:dexed"
+               ],
+               "ai-tagged": true
+            },
+            "31  ST.HELENS": {
+               "A": "clips/0e1f14c1-dafa-4f36-af72-38971cbb5d09-A.ogg",
+               "B": "clips/0e1f14c1-dafa-4f36-af72-38971cbb5d09-B.ogg",
+               "C": "clips/0e1f14c1-dafa-4f36-af72-38971cbb5d09-C.ogg",
+               "tags": [
+                  "engine:dexed"
+               ]
+            },
+            "32  EXPLOSION": {
+               "A": "clips/610ba931-5952-4468-a478-9c31f25f9d4c-A.ogg",
+               "B": "clips/610ba931-5952-4468-a478-9c31f25f9d4c-B.ogg",
+               "C": "clips/610ba931-5952-4468-a478-9c31f25f9d4c-C.ogg",
+               "tags": [
+                  "car",
+                  "engine:dexed",
+                  "outside, urban or manmade",
+                  "road",
+                  "vehicle"
+               ],
+               "ai-tagged": true
+            }
+         }
+      },
+      "Drumkits Percussion": {
+         "Default": {
+            "Default_C2": {
+               "note": "C2",
+               "song": "clips/740f1b02-137a-47c0-97f2-6bd9b17b8621.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumkits percussion"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Db2": {
+               "note": "Db2",
+               "song": "clips/d9986c19-2611-47e2-9fec-66039db4b0a9.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumkits percussion",
+                  "wood block"
+               ],
+               "ai-tagged": true
+            },
+            "Default_D2": {
+               "note": "D2",
+               "song": "clips/daa16c2f-cb6d-47c2-a556-3ccf9773f27f.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumkits percussion"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Eb2": {
+               "note": "Eb2",
+               "song": "clips/26097e43-31dc-460f-aa0d-d875179c0daa.ogg",
+               "tags": [
+                  "clapping",
+                  "engine:drumkits percussion",
+                  "hands",
+                  "ping",
+                  "slap, smack"
+               ],
+               "ai-tagged": true
+            },
+            "Default_E2": {
+               "note": "E2",
+               "song": "clips/17c62736-88c3-4ad7-a0a3-ec9d1e435955.ogg",
+               "tags": [
+                  "clapping",
+                  "engine:drumkits percussion",
+                  "finger snapping",
+                  "hands",
+                  "slap, smack"
+               ],
+               "ai-tagged": true
+            },
+            "Default_F2": {
+               "note": "F2",
+               "song": "clips/d29c8d34-8074-47d4-9934-62704f72258e.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumkits percussion"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Gb2": {
+               "note": "Gb2",
+               "song": "clips/271bd44b-30e0-4b29-ab67-ac90e90a3f93.ogg",
+               "tags": [
+                  "chink, clink",
+                  "engine:drumkits percussion",
+                  "glass",
+                  "shatter"
+               ],
+               "ai-tagged": true
+            },
+            "Default_G2": {
+               "note": "G2",
+               "song": "clips/c6ad5499-5eda-4f33-bcf0-b70efbdd91f3.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumkits percussion"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Ab2": {
+               "note": "Ab2",
+               "song": "clips/2c00c686-a05e-4a6d-bd31-d41ea66641f6.ogg",
+               "tags": [
+                  "coin (dropping)",
+                  "engine:drumkits percussion",
+                  "glass",
+                  "rattle"
+               ],
+               "ai-tagged": true
+            },
+            "Default_A2": {
+               "note": "A2",
+               "song": "clips/d190e547-123a-43f7-9088-7404c6d886a0.ogg",
+               "tags": [
+                  "clang",
+                  "cowbell",
+                  "ding",
+                  "engine:drumkits percussion"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Bb2": {
+               "note": "Bb2",
+               "song": "clips/64e82c3b-285c-4198-80b2-e43d14baddfd.ogg",
+               "tags": [
+                  "chink, clink",
+                  "engine:drumkits percussion",
+                  "finger snapping",
+                  "hands",
+                  "ping"
+               ],
+               "ai-tagged": true
+            },
+            "Default_B2": {
+               "note": "B2",
+               "song": "clips/3400439b-5d4a-40f8-bd21-8d2d1974d15d.ogg",
+               "tags": [
+                  "chink, clink",
+                  "clang",
+                  "ding",
+                  "engine:drumkits percussion",
+                  "glass"
+               ],
+               "ai-tagged": true
+            },
+            "Default_C3": {
+               "note": "C3",
+               "song": "clips/7f7e80cc-a8f9-4c7d-ad59-7aab8b3056ae.ogg",
+               "tags": [
+                  "chink, clink",
+                  "cowbell",
+                  "ding",
+                  "engine:drumkits percussion",
+                  "glass"
+               ],
+               "ai-tagged": true
+            }
+         }
+      },
+      "DrumSynth": {
+         "Default": {
+            "Default_Db2": {
+               "note": "Db2",
+               "song": "clips/3f2b7b13-88b9-4bd2-abf6-aa1f60fefd9c.ogg",
+               "tags": [
+                  "door",
+                  "engine:drumsynth",
+                  "ping",
+                  "tick"
+               ],
+               "ai-tagged": true
+            },
+            "Default_D2": {
+               "note": "D2",
+               "song": "clips/afa5d2e5-1d9c-4e3e-8df3-1e392c1f1df5.ogg",
+               "tags": [
+                  "engine:drumsynth",
+                  "ringtone",
+                  "telephone"
+               ],
+               "ai-tagged": true
+            },
+            "Default_E2": {
+               "note": "E2",
+               "song": "clips/ee416e67-8a88-4862-beb4-fbe8bf0e8d19.ogg",
+               "tags": [
+                  "engine:drumsynth",
+                  "ping",
+                  "ringtone"
+               ],
+               "ai-tagged": true
+            },
+            "Default_F2": {
+               "note": "F2",
+               "song": "clips/77e365e7-4a2b-4737-bbe5-9b37d410908c.ogg",
+               "tags": [
+                  "chink, clink",
+                  "engine:drumsynth",
+                  "glass",
+                  "tick"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Gb2": {
+               "note": "Gb2",
+               "song": "clips/4aac7f1f-8260-44fb-b9a7-fccec4addb8e.ogg",
+               "tags": [
+                  "door",
+                  "engine:drumsynth",
+                  "tap",
+                  "tick"
+               ],
+               "ai-tagged": true
+            },
+            "Default_G2": {
+               "note": "G2",
+               "song": "clips/242690e9-cd56-419d-aac8-45bbcf5c684b.ogg",
+               "tags": [
+                  "door",
+                  "engine:drumsynth",
+                  "tick"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Ab2": {
+               "note": "Ab2",
+               "song": "clips/a2b2f592-719b-42e4-a4f0-7ea0a5a9d262.ogg",
+               "tags": [
+                  "engine:drumsynth",
+                  "liquid",
+                  "snake",
+                  "spray",
+                  "whoosh, swoosh, swish"
+               ],
+               "ai-tagged": true
+            },
+            "Default_A2": {
+               "note": "A2",
+               "song": "clips/108c6aad-8c3c-415c-8720-7f91e44d20a6.ogg",
+               "tags": [
+                  "drum",
+                  "engine:drumsynth"
+               ],
+               "ai-tagged": true
+            },
+            "Default_Bb2": {
+               "note": "Bb2",
+               "song": "clips/260538a9-d46b-4f07-956d-21bf14186a64.ogg",
+               "tags": [
+                  "ding",
+                  "engine:drumsynth",
+                  "plop",
+                  "ringtone"
+               ],
+               "ai-tagged": true
+            },
+            "Default_B2": {
+               "note": "B2",
+               "song": "clips/b768acf1-4e3f-4405-8e80-bc70e41e3dcf.ogg",
+               "tags": [
+                  "engine:drumsynth",
+                  "inside, small room",
+                  "liquid",
+                  "speech",
+                  "spray"
+               ],
+               "ai-tagged": true
+            },
+            "Default_C3": {
+               "note": "C3",
+               "song": "clips/d95049bd-7861-44e2-a48f-513c5c2bb11c.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_Db3": {
+               "note": "Db3",
+               "song": "clips/63a3aab8-0237-47c6-bc6d-c3ae8a95d3dc.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_D3": {
+               "note": "D3",
+               "song": "clips/7384daec-5e11-4611-b8a7-429905253689.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_Eb3": {
+               "note": "Eb3",
+               "song": "clips/9fdd1b88-51c3-4d58-857d-4f9ea980b7b5.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_E3": {
+               "note": "E3",
+               "song": "clips/97881a63-6186-48ba-98fc-ac288ed87bf6.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_F3": {
+               "note": "F3",
+               "song": "clips/a472af69-2357-4fed-a011-f12d77b293e6.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_Gb3": {
+               "note": "Gb3",
+               "song": "clips/1ad0b41c-8da8-4335-aa37-3a7626ccdb83.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_G3": {
+               "note": "G3",
+               "song": "clips/0cef1407-861a-46ba-886e-7af9321318c6.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_Ab3": {
+               "note": "Ab3",
+               "song": "clips/883455b6-d1ef-43ac-b638-aea2fe9cdb7d.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_A3": {
+               "note": "A3",
+               "song": "clips/ca54726a-ec9e-44d3-af5c-1c50a9ce6c37.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_Bb3": {
+               "note": "Bb3",
+               "song": "clips/90f34548-3725-44f2-8df2-fcfbb4f8b329.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            },
+            "Default_B3": {
+               "note": "B3",
+               "song": "clips/aa6777a2-727e-4f6b-b61d-6944fb755f7e.ogg",
+               "tags": [
+                  "engine:drumsynth"
+               ]
+            }
+         }
+      },
+      "Fabla": {
+         "Default": {
+            "fabla808_Db-1": {
+               "note": "Db-1",
+               "song": "clips/207dd7e6-7a0c-4ec7-8309-41c3e480dd29.ogg",
+               "tags": [
+                  "engine:fabla"
                ]
             }
          }
@@ -23814,11 +26406,28 @@
       }
    },
    "meta": {
-      "date": "2025-09-05 17:32:19",
+      "date": "2025-09-06 16:52:14",
       "stats": {
-         "clips": 2146,
-         "engines": 18,
-         "banks": 66
-      }
+         "clips": 2387,
+         "engines": 21,
+         "banks": 75
+      },
+      "version": "v0.2",
+      "blacklist": [
+         "Dexed||DX7_VRC-105-A_SOUND_EFFECT||STORM 2",
+         "Dexed||DX7_VRC-105-A_SOUND_EFFECT||STORM 1",
+         "Dexed||DX7_VRC-105-A_SOUND_EFFECT||TEL CALL 1",
+         "Dexed||DX7_VRC-108-B_GARY_LEUENBERGER_SELECTION||FM Teapot",
+         "Dexed||ROM3A||32  TAKE OFF",
+         "Dexed||DX7II_VRC-1003-B2_PERCUSSION_SE||Sea Side",
+         "Dexed||DX7II_VRC-1003-B2_PERCUSSION_SE||Passing",
+         "Dexed||DX7II_VRC-1003-B1_PERCUSSION_SE||Bad trip",
+         "Dexed||ROM1B||09  HARPSICH 2",
+         "Dexed||DX7_VRC-105-A_SOUND_EFFECT||WAVE 4",
+         "Dexed||ROM1A||32  TAKE OFF",
+         "Dexed||DX7II_VRC-1003-B1_PERCUSSION_SE||Catch it",
+         "DrumSynth||Default||Default||Eb2",
+         "Dexed||ROM1B||30  HARP    2"
+      ]
    }
 }
