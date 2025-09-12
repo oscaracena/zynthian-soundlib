@@ -1,0 +1,6 @@
+numpy
+resampy
+tensorflow
+soundfile
+tf-keras
+ollama
