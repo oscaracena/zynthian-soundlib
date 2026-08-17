@@ -107,27 +107,27 @@ Status codes:
 * [DONE] OB-Xf
 * [DONE] Obxd
 * Odin2
-* OPNplug
+* [DONE] OPNplug
 * padthv1
 * Pianoteq STAGE 8.3.1
-* Raffo Synth
-* Red Zeppelin 4
-* Red Zeppelin 5
-* Red Zeppelin Drumkit
-* Red Zeppelin Drumkit Multi
-* reMID
-* RipplerX
-* samplv1
+* [DONE] Raffo Synth
+* [DONE] Red Zeppelin 4
+* [DONE] Red Zeppelin 5
+* [DONE] Red Zeppelin Drumkit
+* [DONE] Red Zeppelin Drumkit Multi
+* [DONE] reMID
+* [DONE] RipplerX
+* [?] samplv1
 * setBfree - Hammond Emulator
-* setBfree DSP Tonewheel
-* Sfizz: SFZ
-* SO-404 Bass Synthesizer
-* SO-666 Feedback Synthesizer
-* SO-kl5 Piano Synthesizer
-* Sorcer
-* String machine
+* [?] setBfree DSP Tonewheel
+* [DONE] Sfizz: SFZ
+* [DONE] SO-404 Bass Synthesizer
+* [DONE] SO-666 Feedback Synthesizer
+* [DONE] SO-kl5 Piano Synthesizer
+* [DONE] Sorcer
+* [DONE] String machine
 * Surge XT
-* synthv1
+* [DONE] synthv1
 * TAL U-No-LX-V2
 * the infamous cellular automaton synth
 * Triceratops
